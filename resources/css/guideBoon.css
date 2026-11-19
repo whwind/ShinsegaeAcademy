@@ -1,0 +1,395 @@
+
+main {
+	padding-bottom:0;
+}
+/**************************** .guide ****************************/
+.guideWrap {
+	margin-top:40px;
+	padding-top:40px;
+	padding-bottom:120px;
+	background:#FFFBF2;
+	> div {
+		width:1600px;
+		margin:0 auto;
+		.courseCard {
+			display:flex;
+			justify-content:space-between;
+			gap:0 24px;
+			> li {
+				display:flex;
+				flex-direction:column;
+				width:calc(100% / 3);
+				height:264px;
+				padding:24px 24px 0;
+				border:1px solid #ECECEC;
+				background:#fff;
+				h4 {
+					color:#A38348;
+					font-size:12px;
+					line-height:12px;
+					font-weight:400;
+					letter-spacing:3px;
+				}
+				dl {
+					margin-top:16px;
+					dt {
+						font-family:"Noto Serif KR";;
+						font-size:24px;
+						line-height:34px;
+						font-weight:600;
+					}
+					dd {
+						margin-top:16px;
+						color:#666;
+						font-size:14px;
+						line-height:17px;
+					}
+				}
+				a {
+					position:relative;
+					display:block;
+					height:66px;
+					margin-top:auto;
+					font-size:14px;
+					font-weight:600;
+					line-height:66px;
+					border-top:1px solid #ECECEC;
+					background:url(../images/arrow_right01.png) no-repeat 100% 50%;
+				}
+			}
+		}
+		.enrollment {
+			display:flex;
+			justify-content:space-between;
+			margin-top:40px;
+			.webHidden {
+				width:248px;
+				li {
+					padding:16px;
+					border-bottom:1px solid #ECECEC;
+					cursor:pointer;
+					strong {
+						display:block;
+						font-size:14px;
+						font-weight:500;
+						line-height:24px;
+						span {
+							margin-right:8px;
+							font-family: "Noto Serif KR";
+							color:#A38348;
+							font-size:15px;
+							font-weight:600;
+							line-height:24px;
+						}
+					}
+					p {
+						padding-left:26px;
+						color:#666;
+						font-size:11px;
+						font-weight:400;
+						line-height:19px;
+					}
+					&.on {
+						border-bottom:2px solid #F22C2D;
+						background:#F7F1E6;
+						strong {
+							color:#F22C2D;
+						}
+					}
+				}
+			}
+			.accordion {
+				width:1288px;
+				details {
+					&:first-of-type {
+						> div {
+							padding-top:0;
+							border-top:none;
+						}
+					}
+					summary {
+						display:none;
+					}
+					> div {
+						padding:40px 0;
+						border-top:1px solid #ECECEC;
+						h6 {
+							font-family: "Noto Serif KR";
+							font-size:26px;
+							font-weight:600;
+							line-height:42px;
+							&+ p {
+								margin-top:24px;
+							}
+						}
+						> p {
+							margin-top:8px;
+							color:#666;
+							font-size:15px;
+							font-weight:400;
+							line-height:21px;
+							&.iconBook {
+								padding-left:26px;
+								color:#666;
+								font-size:14px;
+								font-weight:400;
+								line-height:27px;
+								background:url(../images/icon_book.png) no-repeat 0 50%;
+								strong {
+									color:#222;
+								}
+							}
+							strong {
+								color:#222;
+								font-weight:400;
+							}
+						}
+						ul.blockList {
+							margin-top:24px;
+							padding:16px;
+							border-left:2px solid #A38348;
+							background:#F7F1E6;
+							> li {
+								margin-top:4px;
+								color:#666;
+								font-size:14px;
+								font-weight:400;
+								line-height:27px;
+								strong {
+									color:#222;
+								}
+								&.inquiry {
+									padding-left:28px;
+									background:url(../images/icon_inquiry02.png) no-repeat 3px 50%;
+								}
+							}
+						}
+						.benefit {
+							li {
+								margin-top:40px;
+								> span {
+									display:block;
+									font-family: "Noto Serif KR";
+									color:#A38348;
+									font-size:14px;
+									font-weight:600;
+									line-height:14px;
+								}
+								> strong {
+									display:block;
+									margin-top:8px;
+									font-size:18px;
+									font-weight:400;
+									line-height:22px;
+								}
+								> p {
+									margin-top:24px;
+									font-size:14px;
+									font-weight:400;
+									line-height:17px;
+								}
+								> dl {
+									display:flex;
+									margin-top:16px;
+									> dt {
+										width:116px;
+										color:#666;
+										font-size:14px;
+										font-weight:400;
+									}
+									> dd {
+										color:#666;
+										font-size:14px;
+										font-weight:400;
+									}
+									&:first-of-type {
+										margin-top:24px;
+									}
+									&.topLine {
+										margin-top:24px;
+										dt {
+											padding-top:16px;
+											border-top:1px solid #F0EDE6;
+										}
+										dd {
+											padding-top:16px;
+											border-top:1px solid #F0EDE6;
+										}
+									}
+								}
+								.annual {
+									display:flex;
+									justify-content:space-between;
+									margin-top:20px;
+									> dl {
+										display:flex;
+										justify-content:space-between;
+										align-items:center;
+										width:637px;
+										height:122px;
+										background:#4A3727;
+										&:first-child {
+											border:1px solid #E3DAC8;
+											background:#F7F1E6;
+											dt {
+												p {
+													color:#666;
+												}
+											}
+											dd {
+												border-left:1px solid #E3DAC8;
+											}
+										}
+										dt {
+											padding:24px;
+											span {
+												color:#A38348;
+												font-size:9px;
+												font-weight:400;
+												line-height:16px;
+												letter-spacing:2px;
+											}
+											p {
+												margin-top:6px;
+												color:#EEE6D8;
+												font-size:14px;
+												font-weight:400;
+												line-height:27px;
+											}
+										}
+										dd {
+											display:flex;
+											flex-direction:column;
+											align-items:center;
+											justify-content:center;
+											width:92px;
+											height:96px;
+											text-align:center;
+											border-left:1px solid #A38348;
+											span {
+												color:#A38348;
+												font-size:12px;
+												font-weight:400;
+											}
+											p {
+												color:#A38348;
+												font-size:12px;
+												font-weight:400;
+												line-height:53px;
+												strong {
+													font-size:32px;
+													font-weight:600;
+													line-height:32px;
+												}
+											}
+										}
+									}
+								}
+								.infoList {
+									display:flex;
+									margin-top:24px;
+									dl {
+										width:calc(100% / 3);
+										padding:80px 24px 0 24px;
+										border-left:1px solid #DBDBDB;
+										&:first-child {
+											border-left:none;
+										}
+										dt {
+											color:#A38348;
+											font-size:12px;
+											font-weight:400;
+											line-height:12px;
+											letter-spacing:3px;
+										}
+										dd {
+											margin-top:16px;
+											strong {
+												display:block;
+												font-size:18px;
+												font-weight:400;
+												line-height:22px;
+											}
+											p {
+												margin-top:4px;
+												color:#666;
+												font-size:12px;
+												font-weight:400;
+												line-height:17px;
+											}
+										}
+										&:nth-child(1) {
+											background:url(../images/guide_user.png) no-repeat 24px 24px;
+										}
+										&:nth-child(2) {
+											background:url(../images/guide_user.png) no-repeat 24px 24px;
+										}
+										&:nth-child(3) {
+											background:url(../images/guide_user.png) no-repeat 24px 24px;
+										}
+									}
+								}
+							}
+						}
+						.parking {
+							display:flex;
+							justify-content:space-between;
+							margin-top:40px;
+							dl {
+								position:relative;
+								width:397px;
+								padding:56px 24px 16px;
+								dt {
+									color:#A38348;
+									font-size:12px;
+									font-weight:400;
+									line-height:12px;
+									letter-spacing:3px;
+								}
+								dd {
+									margin-top:16px;
+									strong {
+										display:block;
+										font-size:18px;
+										font-weight:400;
+										line-height:22px;
+									}
+									p {
+										margin-top:4px;
+										color:#666;
+										font-size:12px;
+										font-weight:400;
+										line-height:17px;
+									}
+								}
+								&:nth-child(1) {
+									background:url(../images/guide_car.png) no-repeat 24px 0;
+								}
+								&:nth-child(2) {
+									background:url(../images/guide_cash.png) no-repeat 24px 0;
+								}
+								&:nth-child(3) {
+									background:url(../images/guide_park.png) no-repeat 24px 0;
+								}
+								&:before {
+									content:'';
+									position:absolute;
+									top:50%;
+									left:-33px;
+									width:17px;
+									height:17px;
+									background:url(../images/arrow_right02.png) no-repeat 50% 50%;
+								}
+								&:first-child {
+									&:before {
+										display:none;
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}
