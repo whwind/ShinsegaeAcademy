@@ -4,7 +4,7 @@
 	justify-content:space-between;
 	align-items:start;
 	width:1600px;
-	margin:40px auto 0;
+	margin:56px auto 0;
 	nav {
 		width:248px;
 		min-height:1024px;
@@ -185,6 +185,7 @@
 					font-size:18px;
 					font-weight:600;
 					list-style-type:none;
+					cursor:pointer;
 					span {
 						color:#F22C2D;
 						font-size:16px;
@@ -213,6 +214,9 @@
 						transform:rotate(180deg);
 						transition:.5s;
 					}
+				}
+				&:last-of-type {
+					border-bottom:none;
 				}
 				&::details-content {
 					block-size:0;
