@@ -1175,19 +1175,16 @@ section .swiper {
 	position:relative;
 	overflow:hidden;
 	width:100vw;
-	height:850px;
 	margin-top:64px;
 	.swiper-wrapper {
 		display:flex;
 		position:relative;
 		z-index: 1;
 		width:100vw;
-		height:799px;
 		.swiper-slide {
 			flex-shrink:0;
 			position:relative;
 			width:100vw;
-			height:799px;
 			img {
 				width:100%;
 				height:auto;

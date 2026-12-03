@@ -21,14 +21,7 @@ if(document.querySelector('header .nav').scrollWidth == 1920){
 			el.classList.remove('on');
 		})
 	});
-}
-
-// 패밀리 사이트
-var familyBtn = document.querySelector('footer .family button');
-familyBtn.addEventListener('click', function(e){
-	e.preventDefault();
-	this.classList.toggle('on');
-});
+};
 
 //플로팅 메뉴
 var flotingBtn = document.querySelector('.floting .close');
