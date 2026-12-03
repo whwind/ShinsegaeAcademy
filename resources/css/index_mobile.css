@@ -199,7 +199,7 @@ header {
 		content:'';
 		position:absolute;
 		z-index:10;
-		bottom:16px;
+		bottom:66px;
 		left:50%;
 		transform:translateX(-50%);
 		width:29px;
@@ -480,7 +480,7 @@ header {
 										right:-14px;
 										width:10px;
 										height:10px;
-										background:url(../images/arrow_right03.png) no-repeat 50% 50%;
+										background:url(../images/mobile_arrow_right01.svg) no-repeat 50% 50%;
 										background-size:100%;
 									}
 								}
