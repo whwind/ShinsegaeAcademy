@@ -41,26 +41,31 @@ window.addEventListener('scroll', function(){
 // 메인 메뉴
 var navBtn = document.querySelectorAll('header .activeSub > li > a');
 var navSub = document.querySelectorAll('header .activeSub > li > div');
-if(document.querySelector('header').scrollWidth >= 1920){
-	navBtn.forEach(function(el, idx) {
-		el.addEventListener('mouseenter', function(e){
-			navSub.forEach(function(e,ix){
-				if(idx == ix) {
-					e.classList.add('on');
-				} else {
-					e.classList.remove('on');
-				}
-			});
-		});
-	});
+var menu = document.querySelector('.menu');
+var nav = document.querySelector('nav');
+menu.addEventListener('click', function(e){
+	nav.classList.toggle('on');
+});
+navBtn.forEach(function(el, idx) {
+	el.addEventListener('click', function(e) {
+		e.preventDefault();
 
-	document.querySelector('nav').addEventListener('mouseleave', function(e){
-		console.log('a');
-		navSub.forEach(function(el){
-			el.classList.remove('on');
-		})
+		var isActive = el.classList.contains('on');
+
+		navBtn.forEach(function(btn) {
+			btn.classList.remove('on');
+		});
+
+		navSub.forEach(function(sub) {
+			sub.classList.remove('on');
+		});
+
+		if (!isActive) {
+			el.classList.add('on');
+			navSub[idx].classList.add('on');
+		}
 	});
-}
+});
 
 // 띠배너 여부
 var lineBtn = document.querySelector('.line-btn');
