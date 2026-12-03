@@ -78,13 +78,20 @@ if (lineBtn) {
 var searchBox = document.querySelector('.searchBox');
 var header = document.querySelector('header');
 var ranking = document.querySelector('.ranking');
+var seachToggle = document.querySelectorAll('.seachToggle');
 searchBox.addEventListener('focus', function() {
 	header.classList.add('hide');
 	ranking.classList.add('on');
+	seachToggle.forEach(function(el) {
+		el.classList.add('on');
+	});
 });
 searchBox.addEventListener('blur', function() {
 	header.classList.remove('hide');
 	ranking.classList.remove('on');
+	seachToggle.forEach(function(el) {
+		el.classList.remove('on');
+	});
 });
 
 
