@@ -1,0 +1,132 @@
+
+.lectorWrap {
+	display:flex;
+	justify-content:space-between;
+	align-items:start;
+	width:1600px;
+	margin:56px auto 0;
+	nav {
+		display:flex;
+		flex-direction:column;
+		width:248px;
+		min-height:1024px;
+		padding:26px 20px 40px;
+		background:#F0F1EB;
+		p {
+			color:#888;
+			font-size:11px;
+			font-weight:400;
+			line-height:17px;
+			letter-spacing:2px;
+		}
+		ul {
+			display:flex;
+			flex-direction:column;
+			margin-top:8px;
+			li {
+				height:48px;
+				border-bottom:1px solid #DCE3D4;
+				a {
+					display:block;
+					height:48px;
+					padding-left:8px;
+					font-size:14px;
+					font-weight:400;
+					line-height:48px;
+					background-position:8px 50%;
+					background-repeat:no-repeat;
+					&:hover {
+						color:#fff;
+						background-color:#222;
+					}
+				}
+				&.on {
+					a {
+						color:#fff;
+						background-color:#222;
+					}
+				}
+			}
+		}
+		dl {
+			margin-top:auto;
+			padding:16px;
+			border:1px solid #E2DFDB;
+			background:#fff;
+			dt {
+				font-size:14px;
+				font-weight:600;
+				line-height:22px;
+			}
+			dd {
+				margin-top:3px;
+				color:#888;
+				font-size:12px;
+				font-weight:400;
+				line-height:19px;
+				&.tel {
+					margin-top:8px;
+					color:#F22C2D;
+					font-size:18px;
+					font-weight:600;
+					line-height:28px;
+				}
+			}
+		}
+	}
+	.loungeContents {
+		width:1312px;
+		padding-top:24px;
+		h3 {
+			font-size:24px;
+			font-weight:600;
+			line-height:34px;
+		}
+		> p {
+			margin-top:8px;
+			color:#888;
+			font-size:13px;
+			font-weight:400;
+			line-height:21px;
+		}
+		.intro {
+			margin-top:12px;
+			border-top:2px solid #222;
+			border-bottom:2px solid #222;
+			table {
+				thead {
+					tr {
+						th {
+							height:36px;
+							padding-left:16px;
+							color:#666;
+							font-size:12px;
+							font-weight:400;
+							text-align:left;
+							background:#F8F7F5;
+						}
+					}
+				}
+				tbody {
+					tr {
+						td {
+							height:61px;
+							padding-left:16px;
+							color:#222;
+							font-size:16px;
+							font-weight:500;
+							text-align:left;
+							border-top:1px solid #ECECEC;
+							a {
+								font-weight:600;
+							}
+						}
+						&:nth-child(even) td {
+							background:none;
+						}
+					}
+				}
+			}
+		}
+	}
+}

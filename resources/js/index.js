@@ -1,5 +1,6 @@
 
 // 첫 번째 Swiper
+
 var swiper = new Swiper('.swiper', {
 	slidesPerView: 1,
 	spaceBetween: 0,
@@ -13,111 +14,7 @@ var swiper = new Swiper('.swiper', {
 		disableOnInteraction: false
 	},
 	pagination: {
-		el: '.pagination',
-		clickable: true,
-		renderBullet: function (index, className) {
-			return '<li class="' + className + '">' +
-			'<a href="#">' + (index + 1) + '</a>' +
-			'<div class="progress">프로그래스</div>' +
-			'<button type="button">멈춤</button>' +
-			'</li>';
-		},
-	},
-	on: {
-		autoplayTimeLeft: function (swiper, time, progress) {
-			var activeProgress = document.querySelector('.swiper .swiper-pagination-bullet-active .progress');
-			if (activeProgress) {
-				var percent = (1 - progress) * 100;
-				activeProgress.style.setProperty('--progress',percent + '%');
-			}
-		},
-		slideChange: function () {
-			document.querySelectorAll('.swiper .progress').forEach(function (el) {
-				el.style.setProperty('--progress', '0%');
-			});
-		}
-	}
-});
-
-// 첫 번째 Swiper 멈춤 버튼
-var stopEl = document.querySelectorAll('.pagination li button');
-
-stopEl.forEach(function (el) {
-	el.addEventListener('click', function (e) {
-		e.preventDefault();
-		e.stopPropagation();
-		if (el.classList.contains('on')) {
-			swiper.autoplay.start();
-			el.classList.remove('on');
-		} else {
-			swiper.autoplay.stop();
-			el.classList.add('on');
-		}
-	});
-});
-
-// 두 번째 Swiper
-var swiper2 = new Swiper('.swiper2', {
-	slidesPerView: 1,
-	spaceBetween: 0,
-	effect: 'fade',
-	fadeEffect: {
-		crossFade: true
-	},
-	loop: true,
-	autoplay: {
-		delay: 5000,
-		disableOnInteraction: false
-	},
-	pagination: {
-		el: '.page02',
-		clickable: true,
-		renderBullet: function (index, className) {
-			return '<li class="' + className + '">' +
-			'<a href="#">' + (index + 1) + '</a>' +
-			'<div class="progress">프로그래스</div>' +
-			'<button type="button">멈춤</button>' +
-			'</li>';
-		},
-	},
-	on: {
-		autoplayTimeLeft: function (swiper, time, progress) {
-			var activeProgress = document.querySelector('.swiper2 .swiper-pagination-bullet-active .progress');
-			if (activeProgress) {
-				var percent = (1 - progress) * 100;
-				activeProgress.style.setProperty('--progress',percent + '%');
-			}
-		},
-		slideChange: function () {
-			document.querySelectorAll('.swiper2 .progress').forEach(function (el) {
-				el.style.setProperty('--progress', '0%');
-			});
-		}
-	}
-});
-
-// 두 번째 Swiper 멈춤 버튼
-var stopEl2 = document.querySelectorAll('.page02 li button');
-stopEl2.forEach(function (el) {
-	el.addEventListener('click', function (e) {
-		e.preventDefault();
-		e.stopPropagation();
-		if (el.classList.contains('on')) {
-			swiper2.autoplay.start();
-			el.classList.remove('on');
-		} else {
-			swiper2.autoplay.stop();
-			el.classList.add('on');
-		}
-	});
-});
-
-
-// 세 번째 Swiper
-var swiper3 = new Swiper('.swiper03', {
-	slidesPerView: 'auto',
-	pagination: {
-		el: '.swiperPage',
+		el: '.swiper-pagination',
 		clickable: true,
 	},
 	navigation: {
@@ -157,7 +54,7 @@ if(document.querySelector('header').scrollWidth >= 1920){
 		});
 	});
 
-	document.querySelector('header').addEventListener('mouseleave', function(e){
+	document.querySelector('nav').addEventListener('mouseleave', function(e){
 		console.log('a');
 		navSub.forEach(function(el){
 			el.classList.remove('on');
@@ -165,12 +62,31 @@ if(document.querySelector('header').scrollWidth >= 1920){
 	});
 }
 
-// 패밀리 사이트
-var familyBtn = document.querySelector('footer .family button');
-familyBtn.addEventListener('click', function(e){
-	e.preventDefault();
-	this.classList.toggle('on');
+// 띠배너 여부
+var lineBtn = document.querySelector('.line-btn');
+if (lineBtn) {
+	navSub.forEach(function(el) {
+		if (lineBtn) {
+			el.classList.add('interval');
+		} else {
+			el.classList.remove('interval');
+		}
+	});
+};
+
+// 검색창
+var searchBox = document.querySelector('.searchBox');
+var header = document.querySelector('header');
+var ranking = document.querySelector('.ranking');
+searchBox.addEventListener('focus', function() {
+	header.classList.add('hide');
+	ranking.classList.add('on');
 });
+searchBox.addEventListener('blur', function() {
+	header.classList.remove('hide');
+	ranking.classList.remove('on');
+});
+
 
 //플로팅 메뉴
 var flotingBtn = document.querySelector('.floting .close');
@@ -188,7 +104,7 @@ infoBtn.forEach(function(el) {
 		document.querySelector('.info .myList').classList.toggle('on');
 		if (el.classList.contains('on')) {
 			if(el.classList.contains('webHidden')){
-				el.innerText = '나의 수강현황 접기';
+				el.innerText = '접기';
 			} else {
 				el.innerText = '접기';
 			}

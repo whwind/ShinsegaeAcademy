@@ -1,0 +1,274 @@
+
+.lectorWrap {
+	display:flex;
+	justify-content:space-between;
+	align-items:start;
+	width:1600px;
+	margin:56px auto 0;
+	nav {
+		display:flex;
+		flex-direction:column;
+		width:248px;
+		min-height:1024px;
+		padding:26px 20px 40px;
+		background:#F0F1EB;
+		p {
+			color:#888;
+			font-size:11px;
+			font-weight:400;
+			line-height:17px;
+			letter-spacing:2px;
+		}
+		ul {
+			display:flex;
+			flex-direction:column;
+			margin-top:8px;
+			li {
+				height:48px;
+				border-bottom:1px solid #DCE3D4;
+				a {
+					display:block;
+					height:48px;
+					padding-left:8px;
+					font-size:14px;
+					font-weight:400;
+					line-height:48px;
+					background-position:8px 50%;
+					background-repeat:no-repeat;
+					&:hover {
+						color:#fff;
+						background-color:#222;
+					}
+				}
+				&.on {
+					a {
+						color:#fff;
+						background-color:#222;
+					}
+				}
+			}
+		}
+		dl {
+			margin-top:auto;
+			padding:16px;
+			border:1px solid #E2DFDB;
+			background:#fff;
+			dt {
+				font-size:14px;
+				font-weight:600;
+				line-height:22px;
+			}
+			dd {
+				margin-top:3px;
+				color:#888;
+				font-size:12px;
+				font-weight:400;
+				line-height:19px;
+				&.tel {
+					margin-top:8px;
+					color:#F22C2D;
+					font-size:18px;
+					font-weight:600;
+					line-height:28px;
+				}
+			}
+		}
+	}
+	.loungeContents {
+		width:1312px;
+		padding-top:24px;
+		h3 {
+			font-size:24px;
+			font-weight:600;
+			line-height:34px;
+		}
+		> p {
+			margin-top:8px;
+			color:#888;
+			font-size:13px;
+			font-weight:400;
+			line-height:21px;
+		}
+		input[type=checkbox].default {
+			&:after {
+				background:url(../images/checkbox_bg02.png) no-repeat 50% 50%;
+			}
+		}
+		fieldset {
+			display:flex;
+			justify-content:space-between;
+			align-items:center;
+			margin-top:12px;
+			padding:24px 40px;
+			background:#F8F7F5;
+			label {
+				margin-left:40px;
+				color:#888;
+				font-size:14px;
+				font-weight:700;
+				&:first-of-type {
+					margin-left:0;
+				}
+			}
+			select {
+				width:290px;
+				margin-left:8px;
+			}
+			button {
+				width:80px;
+				height:48px;
+				margin-left:31px;
+				color:#fff;
+				font-size:15px;
+				font-weight:500;
+				line-height:48px;
+				border-radius:8px;
+				background:#222;
+			}
+		}
+		.intro {
+			margin-top:40px;
+			h4 {
+				font-size:20px;
+				font-weight:600;
+				line-height:24px;
+			}
+			.tableBtn {
+				display:flex;
+				justify-content:space-between;
+				align-items:end;
+				margin-top:8px;
+				div {
+					display:flex;
+					button {
+						height:44px;
+						padding:0 16px;
+						margin-left:8px;
+						color:#fff;
+						font-size:15px;
+						font-weight:500;
+						line-height:44px;
+						border-radius:8px;
+						background:#222;
+						&.icon {
+							padding-left:36px;
+							color:#222;
+							line-height:42px;
+							border:1px solid #DBDBDB;
+							background:#fff;
+							&:disabled {
+								opacity:.4;
+								cursor:auto;
+							}
+						}
+						&.print {
+							background:#fff url(../images/icon_print.png) no-repeat 12px 50%;
+						}
+						&.down {
+							background:#fff url(../images/icon_download02.png) no-repeat 12px 50%;
+						}
+					}
+				}
+			}
+			table {
+				margin-top:8px;
+				border-top:2px solid #222;
+				border-bottom:2px solid #222;
+				thead {
+					tr {
+						th {
+							height:36px;
+							padding-left:16px;
+							color:#666;
+							font-size:12px;
+							font-weight:400;
+							text-align:left;
+							background:#F8F7F5;
+						}
+					}
+				}
+				tbody {
+					tr {
+						td {
+							height:61px;
+							padding-left:16px;
+							color:#222;
+							font-size:16px;
+							font-weight:500;
+							text-align:left;
+							border-top:1px solid #ECECEC;
+							a {
+								display:inline-block;
+								width:16px;
+								height:16px;
+								text-indent:-9999em;
+								&.print {
+									background:url(../images/icon_print.png) no-repeat 50% 50%;
+								}
+								&.down {
+									margin-left:34px;
+									background:url(../images/icon_download02.png) no-repeat 50% 50%;
+								}
+							}
+						}
+						&:nth-child(even) td {
+							background:none;
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+/**************************** popup *********************************/
+.popup {
+	.certiAppli {
+		margin-top:48px;
+		h6 {
+			font-size:18px;
+			font-weight:600;
+			line-height:18px;
+		}
+		dl {
+			display:flex;
+			justify-content:space-between;
+			align-items:center;
+			margin-top:8px;
+			dt {
+				width:112px;
+				color:#666;
+				font-size:12px;
+				font-weight:400;
+				line-height:12px;
+			}
+			dd {
+				flex:1;
+				input[type=text] {
+					&:disabled {
+						width:100%;
+						height:36px;
+						border:0;
+						background:none;
+					}
+				}
+				select {
+					width:100%;
+				}
+			}
+		}
+		p.point {
+			margin-top:24px;
+			color:#666;
+			font-size:16px;
+			font-weight:400;
+			line-height:17px;
+		}
+	}
+	.certiView {
+		width:592px;
+		height:640px;
+		margin-top:40px;
+		background:#F8F7F5;
+	}
+}

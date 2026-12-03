@@ -519,6 +519,22 @@ textarea {
 	}
 }
 
+.inputWrap {
+	position:relative;
+	input[type=text] {
+		width:100%;
+	}
+	button {
+		position:absolute;
+		top:19px;
+		right:10px;
+		width:18px;
+		height:18px;
+		text-indent:-9999em;
+		background:url(../images/icon_delete02.png) no-repeat 50% 50%;
+	}
+}
+
 body, a {
 	font-family:"Pretendard Variable", Pretendard, "Helvetica Neue", "Malgun Gothic";
 	font-weight:400;
@@ -2274,6 +2290,12 @@ footer {
 		}
 		&.line {
 			border-top:1px solid #E5E5E5;
+		}
+		&.center {
+			justify-content:center;
+			button {
+				width:120px;
+			}
 		}
 	}
 	> button {
