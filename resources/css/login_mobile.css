@@ -1,0 +1,216 @@
+
+/**************************** .login ****************************/
+header {
+	padding:0;
+	border:none;
+	h1,
+	.toggle,
+	.nav > ul,
+	fieldset {
+		display:none;
+	}
+}
+footer {
+	display:none;
+}
+#wrap {
+	padding-bottom:0;
+}
+.loginWrap {
+	display:flex;
+	flex-direction:column;
+	width:100vw;
+	max-width:900px;
+	min-height:calc(100vh - 49px);
+	margin:0 auto;
+	padding:80px 20px 40px;
+	h3 {
+		span {
+			display:block;
+			color:#A38348;
+			font-size:10px;
+			font-weight:400;
+			line-height:10px;
+			letter-spacing:2px;
+			text-align:center;
+		}
+		strong {
+			display:block;
+			margin-top:8px;
+			font-family:"Noto Serif KR";
+			font-size:32px;
+			font-weight:600;
+			line-height:32px;
+			letter-spacing:-1px;
+			text-align:center;
+		}
+	}
+	fieldset {
+		display:flex;
+		flex-direction:column;
+		position:relative;
+		margin-top:64px;
+		padding-bottom:49px;
+		label {
+			display:block;
+			color:#888;
+			font-size:12px;
+			font-weight:500;
+			line-height:19px;
+		}
+		input[type=text] {
+			width:100%;
+			margin-top:3px;
+			+ label {
+				margin-top:24px;
+			}
+		}
+		.save {
+			display:flex;
+			justify-content:space-between;
+			align-items:center;
+			gap:0 8px;
+			margin-top:24px;
+			input[type=checkbox].default {
+				border:1px solid #DBDBDB;
+			}
+			label {
+				color:#666;
+				font-size:12px;
+				font-weight:500;
+			}
+			a {
+				margin-left:auto;
+				color:#A38348;
+				font-size:12px;
+				font-weight:500;
+				text-decoration:underline;
+				text-underline-offset:3px;
+			}
+		}
+		.certifi {
+			display:flex;
+			flex-wrap:wrap;
+			justify-content:space-between;
+			gap:0 8px;
+			margin-top:24px;
+			padding-top:16px;
+			border-top:1px solid #ECECEC;
+			p {
+				width:100%;
+				margin-bottom:8px;
+				font-size:12px;
+				font-weight:500;
+				line-height:23px;
+			}
+			input {
+				flex:1;
+				margin:0;
+			}
+			button {
+				width:96px;
+				height:48px;
+				font-size:15px;
+				font-weight:500;
+				line-height:46px;
+				text-align:center;
+				border:1px solid #DBDBDB;
+				border-radius:8px;
+			}
+			span {
+				margin-top:8px;
+				padding-left:16px;
+				color:#F22C2D;
+				font-size:14px;
+				font-weight:500;
+				line-height:14px;
+			}
+		}
+		> p {
+			order:1;
+			margin-top:auto;
+			color:#999;
+			font-size:12px;
+			font-weight:400;
+			line-height:17px;
+		}
+		> button {
+			width:100%;
+			height:48px;
+			margin:24px 0 16px;
+			color:#fff;
+			font-size:14px;
+			font-weight:500;
+			line-height:48px;
+			text-align:center;
+			border-radius:10px;
+			background:#222;
+		}
+		> a {
+			order:2;
+			margin:16px auto 0;
+			color:#A38348;
+			font-size:12px;
+			font-weight:500;
+			line-height:17px;
+			text-decoration:underline;
+			text-underline-offset:3px;
+		}
+	}
+}
+
+.modal {
+	position:fixed;
+	top:0;
+	left:0;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	width:100vw;
+	height:100vh;
+	padding:0 30px;
+	background:rgba(102, 102, 102, .5);
+	.popContents {
+		position:relative;
+		width:100%;
+		padding-top:60px;
+		border-radius:16px;
+		background:#fff;
+		box-shadow:3px 3px 10px rgba(100, 100, 100, .1);
+		p {
+			padding:6px 0;
+			font-size:14px;
+			font-weight:400;
+			line-height:20px;
+			text-align:center;
+		}
+		.btnWrap {
+			display:flex;
+			justify-content:space-between;
+			align-items:center;
+			gap:0 8px;
+			padding:24px;
+			button {
+				flex:1;
+				height:40px;
+				color:#fff;
+				font-size:14px;
+				font-weight:500;
+				line-height:40px;
+				text-align:center;
+				border-radius:8px;
+				background:#222;
+			}
+		}
+		> button {
+			position:absolute;
+			top:24px;
+			right:24px;
+			width:24px;
+			height:24px;
+			text-indent:-9999em;
+			background:url(../images/mobile_icon_close.svg) no-repeat 50% 50%;
+			background-size:24px;
+		}
+	}
+}
