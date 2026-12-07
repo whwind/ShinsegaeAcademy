@@ -181,7 +181,7 @@ input[type=checkbox].default {
 	transition:.5s;
 	+ label {
 		font-size:15px;
-		line-height:20px;
+		line-height:18px;
 	}
 	&:after {
 		content:'';

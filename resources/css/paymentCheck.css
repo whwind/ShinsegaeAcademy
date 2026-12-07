@@ -4,12 +4,10 @@ main {
 	margin:0 auto;
 }
 
-
-
 .paymentCheck {
 	width:1600px;
 	margin:0 auto;
-	> ul {
+	> .flow {
 		display:flex;
 		justify-content:center;
 		align-items:center;

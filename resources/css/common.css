@@ -260,10 +260,12 @@ input[type=checkbox].default {
 	background:#fff;
 	border-radius:3px;
 	transition:.5s;
+	cursor:pointer;
 	+ label {
 		margin-left:5px;
 		font-size:15px;
 		line-height:20px;
+		cursor:pointer;
 	}
 	&:after {
 		content:'';
@@ -1847,60 +1849,50 @@ footer {
 	}
 	.popContents {
 		padding:24px 24px 32px;
-		&.noPad {
-			padding:24px 0 0;
-			.pad {
-				padding:0 24px 32px;
-				border-bottom:1px solid #ECECEC;
-				& + h5 {
-					margin-top:32px;
-				}
-			}
-			.point {
+		.point {
+			display:flex;
+			flex-direction:column;
+			gap:8px 0;
+			margin-top:24px;
+			padding:16px 24px 0;
+			dl {
 				display:flex;
-				flex-direction:column;
-				gap:8px 0;
-				margin-top:24px;
-				padding:16px 24px 0;
-				dl {
+				align-items:center;
+				text-align:left;
+				min-height:48px;
+				dt {
+					width:61px;
+					color:#666;
+					font-size:12px;
+					font-weight:400;
+				}
+				dd {
+					flex:1;
 					display:flex;
 					align-items:center;
-					text-align:left;
-					min-height:48px;
-					dt {
-						width:61px;
-						color:#666;
+					gap:0 8px;
+					strong {
+						color:#F22C2D;
+					}
+					label:last-of-type {
+						margin-left:24px;
+					}
+					input {
+						width:100%;
+					}
+					select {
+						flex:1;
+					}
+					button {
+						min-width:80px;
+						height:56px;
+						color:#fff;
 						font-size:12px;
 						font-weight:400;
-					}
-					dd {
-						flex:1;
-						display:flex;
-						align-items:center;
-						gap:0 8px;
-						strong {
-							color:#F22C2D;
-						}
-						label:last-of-type {
-							margin-left:24px;
-						}
-						input {
-							width:100%;
-						}
-						select {
-							flex:1;
-						}
-						button {
-							min-width:80px;
-							height:56px;
-							color:#fff;
-							font-size:12px;
-							font-weight:400;
-							line-height:56px;
-							text-align:center;
-							border-radius:8px;
-							background:#222;
-						}
+						line-height:56px;
+						text-align:center;
+						border-radius:8px;
+						background:#222;
 					}
 				}
 			}
@@ -1910,6 +1902,13 @@ footer {
 			padding:32px 24px 32px;
 			border-radius:8px;
 			background:#F8F7F5;
+			&.type01 {
+				margin-top:32px;
+				padding:16px 24px;
+				> ul {
+					margin-top:0;
+				}
+			}
 			h5 {
 				color:#6A4F37;
 				font-size:16px;
