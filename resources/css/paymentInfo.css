@@ -125,6 +125,7 @@ main {
 					display:flex;
 					justify-content:space-between;
 					align-items:center;
+					gap:0 40px;
 					padding:20px 24px;
 					border-left:4px solid #E3DAC8;
 					border-bottom:1px solid #E3DAC8;
@@ -132,9 +133,9 @@ main {
 						margin-right:24px;
 					}
 					.subject {
+						flex:1;
 						display:flex;
 						flex-direction:column;
-						width:889px;
 						> span {
 							display:flex;
 							align-items:center;
@@ -277,6 +278,7 @@ main {
 						display:flex;
 						flex-direction:column;
 						align-items:end;
+						min-width:190px;
 						margin-left:auto;
 						strong {
 							color:#222;
