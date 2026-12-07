@@ -1283,20 +1283,22 @@ main {
 	&.fffbf2 {
 		background:#fffbf2;
 	}
+	&.flow {
+		align-items:start;
+	}
 	ul {
 		display:flex;
 		align-items:center;
-		gap:0 8px;
+		gap:0 20px;
 		li {
 			position:relative;
-			padding-right:12px;
 			color:#9A958C;
 			font-size:12px;
 			&:after {
 				content:'';
 				position:absolute;
 				top:12px;
-				right:0;
+				right:-11px;
 				width:6px;
 				height:6px;
 				border-right:1px solid #A8843C;
@@ -1832,6 +1834,17 @@ footer {
 	border-radius:16px;
 	background:#fff;
 	box-shadow:3px 3px 10px rgba(100, 100, 100, .1);
+	> div {
+		> button {
+			position:absolute;
+			top:24px;
+			right:24px;
+			width:24px;
+			height:24px;
+			text-indent:-9999em;
+			background:url(../images/icon_xmark.png) no-repeat 50% 50%;
+		}
+	}
 	.popContents {
 		padding:24px 24px 32px;
 		&.noPad {
@@ -2327,6 +2340,7 @@ footer {
 			}
 			.vipInfo {
 				padding:16px;
+				border-radius:8px;
 				background:#F8F7F5;
 				dl {
 					display:flex;
@@ -2354,6 +2368,7 @@ footer {
 			> ul {
 				margin-top:16px;
 				padding:16px;
+				border-radius:8px;
 				background:#F8F7F5;
 				li {
 					font-size:15px;
@@ -2434,14 +2449,5 @@ footer {
 				width:120px;
 			}
 		}
-	}
-	> button {
-		position:absolute;
-		top:24px;
-		right:24px;
-		width:24px;
-		height:24px;
-		text-indent:-9999em;
-		background:url(../images/icon_xmark.png) no-repeat 50% 50%;
 	}
 }

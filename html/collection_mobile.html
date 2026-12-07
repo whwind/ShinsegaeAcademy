@@ -584,58 +584,11 @@
 		</footer>
 	</div>
 
-	<div class="popup style01" style="display:none;">
-		<div class="popContents">
-			<h5>자녀고객 선택하기</h5>
-			<p>실제 수강하실 회원을 선택해 주세요</p>
-			<div class="table">
-				<table>
-					<colgroup>
-						<col width="14%">
-						<col width="28%">
-						<col width="29%">
-						<col width="29%">
-					</colgroup>
-					<thead>
-						<tr>
-							<th class="center">선택</th>
-							<th>성명</th>
-							<th>관계</th>
-							<th>출생년도</th>
-						</tr>
-					</thead>
-					<tbody>
-						<tr>
-							<td class="center"><input type="checkbox" class="default" title="수강회원 선택"></td>
-							<td>홍길동</td>
-							<td>자녀</td>
-							<td>2019년</td>
-						</tr>
-						<tr>
-							<td class="center"><input type="checkbox" class="default" title="수강회원 선택"></td>
-							<td>홍길동</td>
-							<td>자녀</td>
-							<td>2019년</td>
-						</tr>
-					</tbody>
-				</table>
-			</div>
-			<div class="chilAdd">
-				<button type="button">신규 등록</button>
-			</div>
-		</div>
-		<div class="btnWrap line">
-			<button type="button" class="cancel">취소</button>
-			<button type="button">확인</button>
-		</div>
-		<button type="button">닫기</button>
-	</div>
-
-	<div class="popup style01" style="display:none;">
-		<div class="popContents maxHeight">
-			<h5>자녀고객 선택하기</h5>
-			<p>실제 수강하실 회원을 선택해 주세요</p>
-			<div class="pad">
+	<div class="popup style01">
+		<div>
+			<div class="popContents">
+				<h5>자녀고객 선택하기</h5>
+				<p>실제 수강하실 회원을 선택해 주세요</p>
 				<div class="table">
 					<table>
 						<colgroup>
@@ -646,27 +599,21 @@
 						</colgroup>
 						<thead>
 							<tr>
-								<th>선택</th>
+								<th class="center">선택</th>
 								<th>성명</th>
 								<th>관계</th>
-								<th>생년</th>
+								<th>출생년도</th>
 							</tr>
 						</thead>
 						<tbody>
 							<tr>
-								<td class="center"><input type="checkbox" class="default" title="수강회원 선택" disabled=""></td>
+								<td class="center"><input type="checkbox" class="default" title="수강회원 선택"></td>
 								<td>홍길동</td>
 								<td>자녀</td>
 								<td>2019년</td>
 							</tr>
 							<tr>
-								<td class="center"><input type="checkbox" class="default" title="수강회원 선택" disabled=""></td>
-								<td>홍길동</td>
-								<td>자녀</td>
-								<td>2019년</td>
-							</tr>
-							<tr>
-								<td class="center"><input type="checkbox" class="default" title="수강회원 선택" disabled=""></td>
+								<td class="center"><input type="checkbox" class="default" title="수강회원 선택"></td>
 								<td>홍길동</td>
 								<td>자녀</td>
 								<td>2019년</td>
@@ -674,62 +621,119 @@
 						</tbody>
 					</table>
 				</div>
-			</div>
-			<div class="consent">
-				<h5>자녀회원 등록하기</h5>
-				<ul>
-					<li>신세계포인트 회원의 만 14세 미만 자녀의경우, 법정 대리인(부모)의 서명으로 대체하여 별도 회원가입 절차 없이 강좌를 수강하실 수 있습니다.</li>
-					<li>회원님의 동의를 통해 수집된 개인정보는 수강신청 확인 및 관리 용도로만 사용 됩니다.</li>
-					<li class="small">수집항목 : 관계, 성명, 성별, 생년 </li>
-					<li class="small">활용목적 : 수강신청 및 취소, 수강 내역 확인</li>
-					<li class="small">보유/이용기간 : 수강신청 후 6개월(학기 종료 시 까지) 또는 직접 자녀회원 정보 삭제 시</li>
-				</ul>
-				<p>*개인정보 수집 동의에 거부 하실 수 있으며, 다만 이 경우 수강신청이 제한 됩니다.</p>
-				<div class="radioWrap">
-					<input type="radio" class="default" id="yes" name="consent" checked="">
-					<label for="yes">동의함</label>
-					<input type="radio" class="default" id="no" name="consent">
-					<label for="no">동의안함</label>
-				</div>
-				<div class="children">
-					<dl>
-						<dt>관계</dt>
-						<dd>자녀</dd>
-					</dl>
-					<dl>
-						<dt>성별</dt>
-						<dd class="person">
-							<input type="radio" class="default" id="mm" name="person" checked="">
-							<label for="mm">남</label>
-							<input type="radio" class="default" id="ww" name="person">
-							<label for="ww">여</label>
-						</dd>
-					</dl>
-					<dl>
-						<dt>이름</dt>
-						<dd>
-							<input type="text" placeholder="이름을 입력해 주세요.">
-						</dd>
-					</dl>
-					<dl>
-						<dt>생년</dt>
-						<dd>
-							<select>
-								<option>선택하세요.</option>
-								<option>선택하세요.</option>
-								<option>선택하세요.</option>
-							</select>
-						</dd>
-					</dl>
-					<button type="button">등록</button>
+				<div class="chilAdd">
+					<button type="button">신규 등록</button>
 				</div>
 			</div>
+			<div class="btnWrap line">
+				<button type="button" class="cancel">취소</button>
+				<button type="button">확인</button>
+			</div>
+			<button type="button">닫기</button>
 		</div>
-		<div class="btnWrap line">
-			<button type="button" class="cancel">취소</button>
-			<button type="button">확인</button>
+	</div>
+
+	<div class="popup style01">
+		<div>
+			<div class="popContents maxHeight">
+				<h5>자녀고객 선택하기</h5>
+				<p>실제 수강하실 회원을 선택해 주세요</p>
+				<div class="pad">
+					<div class="table">
+						<table>
+							<colgroup>
+								<col width="14%">
+								<col width="28%">
+								<col width="29%">
+								<col width="29%">
+							</colgroup>
+							<thead>
+								<tr>
+									<th>선택</th>
+									<th>성명</th>
+									<th>관계</th>
+									<th>생년</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td class="center"><input type="checkbox" class="default" title="수강회원 선택" disabled=""></td>
+									<td>홍길동</td>
+									<td>자녀</td>
+									<td>2019년</td>
+								</tr>
+								<tr>
+									<td class="center"><input type="checkbox" class="default" title="수강회원 선택" disabled=""></td>
+									<td>홍길동</td>
+									<td>자녀</td>
+									<td>2019년</td>
+								</tr>
+								<tr>
+									<td class="center"><input type="checkbox" class="default" title="수강회원 선택" disabled=""></td>
+									<td>홍길동</td>
+									<td>자녀</td>
+									<td>2019년</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div>
+				<div class="consent">
+					<h5>자녀회원 등록하기</h5>
+					<ul>
+						<li>신세계포인트 회원의 만 14세 미만 자녀의경우, 법정 대리인(부모)의 서명으로 대체하여 별도 회원가입 절차 없이 강좌를 수강하실 수 있습니다.</li>
+						<li>회원님의 동의를 통해 수집된 개인정보는 수강신청 확인 및 관리 용도로만 사용 됩니다.</li>
+						<li class="small">수집항목 : 관계, 성명, 성별, 생년 </li>
+						<li class="small">활용목적 : 수강신청 및 취소, 수강 내역 확인</li>
+						<li class="small">보유/이용기간 : 수강신청 후 6개월(학기 종료 시 까지) 또는 직접 자녀회원 정보 삭제 시</li>
+					</ul>
+					<p>*개인정보 수집 동의에 거부 하실 수 있으며, 다만 이 경우 수강신청이 제한 됩니다.</p>
+					<div class="radioWrap">
+						<input type="radio" class="default" id="yes" name="consent" checked="">
+						<label for="yes">동의함</label>
+						<input type="radio" class="default" id="no" name="consent">
+						<label for="no">동의안함</label>
+					</div>
+					<div class="children">
+						<dl>
+							<dt>관계</dt>
+							<dd>자녀</dd>
+						</dl>
+						<dl>
+							<dt>성별</dt>
+							<dd class="person">
+								<input type="radio" class="default" id="mm" name="person" checked="">
+								<label for="mm">남</label>
+								<input type="radio" class="default" id="ww" name="person">
+								<label for="ww">여</label>
+							</dd>
+						</dl>
+						<dl>
+							<dt>이름</dt>
+							<dd>
+								<input type="text" placeholder="이름을 입력해 주세요.">
+							</dd>
+						</dl>
+						<dl>
+							<dt>생년</dt>
+							<dd>
+								<select>
+									<option>선택하세요.</option>
+									<option>선택하세요.</option>
+									<option>선택하세요.</option>
+								</select>
+							</dd>
+						</dl>
+						<button type="button">등록</button>
+					</div>
+				</div>
+			</div>
+			<div class="btnWrap line">
+				<button type="button" class="cancel">취소</button>
+				<button type="button">확인</button>
+			</div>
+			<button type="button">닫기</button>
 		</div>
-		<button type="button">닫기</button>
 	</div>
 
 	<script src="../resources/js/common_mobile.js"></script>
