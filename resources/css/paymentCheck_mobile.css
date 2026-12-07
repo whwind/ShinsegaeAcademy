@@ -501,8 +501,23 @@ footer {
 	align-items:center;
 	width:100vw;
 	height:100vh;
-	padding:0 20px;
+	padding:0 24px;
 	background:rgba(102, 102, 102, .5);
+	> div {
+		position:relative;
+		width:100%;
+		> button {
+			position:absolute;
+			top:28px;
+			right:28px;
+			z-index:2;
+			width:14px;
+			height:14px;
+			text-indent:-9999em;
+			background:url(../images/icon_close16.svg) no-repeat 50% 50%;
+			background-size:100%;
+		}
+	}
 	.popContents {
 		position:relative;
 		width:100%;
@@ -525,6 +540,82 @@ footer {
 			font-weight:400;
 			line-height:17px;
 			text-align:center;
+		}
+		.content {
+			margin-top:16px;
+			h6 {
+				font-size:16px;
+				line-height:22px;
+				font-weight:600;
+				text-align:center;
+				strong {
+					color:#F22C2D;
+					font-weight:600;
+				}
+			}
+			p {
+				margin-top:16px;
+				color:#666;
+				font-size:12px;
+				line-height:17px;
+				font-weight:400;
+				text-align:center;
+			}
+			.vipInfo {
+				margin-top:16px;
+				padding:16px;
+				border-radius:8px;
+				background:#F8F7F5;
+				dl {
+					display:flex;
+					justify-content:space-between;
+					align-items:top;
+					&:last-of-type {
+						margin-top:8px;
+						padding-top:8px;
+						border-top:1px solid #ECECEC;
+					}
+					dt {
+						width:177px;
+						color:#666;
+						font-size:14px;
+						line-height:20px;
+						font-weight:400;
+					}
+					dd {
+						color:#A38348;
+						font-size:14px;
+						line-height:20px;
+						font-weight:500;
+					}
+				}
+			}
+			> ul {
+				margin-top:16px;
+				padding:16px;
+				border-radius:8px;
+				background:#F8F7F5;
+				li {
+					font-size:14px;
+					line-height:17px;
+					font-weight:400;
+					&:last-of-type {
+						margin-top:8px;
+						padding-top:8px;
+						border-top:1px solid #ECECEC;
+					}
+					&:before {
+						content:'ㆍ';
+						font-weight:800;
+					}
+				}
+			}
+			.small {
+				margin-top:16px;
+				color:#666;
+				font-size:12px;
+				line-height:20px;
+			}
 		}
 	}
 	.btnWrap {
@@ -559,16 +650,5 @@ footer {
 				width:120px;
 			}
 		}
-	}
-	> button {
-		position:absolute;
-		top:28px;
-		right:46px;
-		z-index:2;
-		width:14px;
-		height:14px;
-		text-indent:-9999em;
-		background:url(../images/icon_close16.svg) no-repeat 50% 50%;
-		background-size:100%;
 	}
 }
