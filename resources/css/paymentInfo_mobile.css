@@ -482,12 +482,12 @@ footer {
 						}
 					}
 					> p {
-						margin-top:8px;
+						margin-top:24px;
 						padding:0 20px;
-						color:#666;
-						font-size:14px;
+						color:#888;
+						font-size:12px;
 						font-weight:400;
-						line-height:17px;
+						line-height:22px;
 					}
 					> dl {
 						display:flex;
@@ -536,6 +536,18 @@ footer {
 								margin-top:4px;
 							}
 						}
+						&.card {
+							margin-top:8px;
+							dt {
+								display:none;
+							}
+							dd {
+								width:100%;
+								select, input {
+									width:calc((100% - 10px) / 2);
+								}
+							}
+						}
 					}
 					.cashSelect {
 						padding:16px 20px 0;
@@ -548,11 +560,17 @@ footer {
 							gap:8px 10px;
 							margin-top:16px;
 							select, input {
-								width:calc((100% - 20px) / 3)
+								width:calc((100% - 20px) / 3);
 							}
 							select {
 								&:first-child {
 									width:100%
+								}
+							}
+							&.fore {
+								input {
+									width:calc((100% - 30px) / 4);
+									padding:0 8px;
 								}
 							}
 						}

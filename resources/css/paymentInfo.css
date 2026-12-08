@@ -472,16 +472,19 @@ main {
 						}
 					}
 					> p {
-						margin-top:24px;
+						margin-top:40px;
 						padding-left:24px;
 						color:#666;
 						font-size:14px;
 						font-weight:400;
 						line-height:17px;
+						& + dl {
+							margin-top:24px;
+						}
 					}
 					> dl {
 						position:relative;
-						margin-top:24px;
+						margin-top:40px;
 						dt {
 							position:absolute;
 							top:0;
@@ -500,7 +503,7 @@ main {
 							color:#666;
 							font-size:14px;
 							font-weight:400;
-							line-height:33px;
+							line-height:17px;
 							select, input {
 								width:160px;
 								&.wide {
@@ -525,12 +528,23 @@ main {
 								border-radius:8px;
 								background:#222;
 							}
+							& + dd {
+								margin-top:8px;
+							}
+						}
+						&.card {
+							dt {
+								display:none;
+							}
+							dd {
+								padding-left:24px;
+							}
 						}
 					}
 					.cashSelect {
+						margin-top:16px;
 						padding-top:24px;
 						padding-left:149px;
-						margin-top:16px;
 						border-top:1px solid #ECECEC;
 						> div {
 							display:flex;
@@ -588,12 +602,12 @@ main {
 						}
 						button {
 							width:80px;
-							height:56px;
+							height:48px;
 							margin:0 8px;
 							color:#fff;
 							font-size:15px;
 							font-weight:500;
-							line-height:56px;
+							line-height:48px;
 							text-align:center;
 							border-radius:8px;
 							background:#222;
@@ -661,13 +675,16 @@ main {
 					font-size:22px;
 					font-weight:600;
 					strong {
-						font-size:24px;
+						color:#F22C2D;
 						font-weight:600;
-
 					}
 				}
 				&.total {
 					border-top:1px solid #DBDBDB;
+					dd {
+						font-size:24px;
+						font-weight:600;
+					}
 				}
 			}
 			button {

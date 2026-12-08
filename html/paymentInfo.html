@@ -331,6 +331,30 @@
 									</dd>
 									<dd>입력하신 전화번호로 결제 요청이 전송됩니다.</dd>
 								</dl>
+								<p>50,000원 이상 결제 시 할부 선택이 가능합니다.</p>
+								<dl class="card">
+									<dt>카드 및 할부 개월</dt>
+									<dd>
+										<select title="신용카드 선택" class="wide">
+											<option>신용카드를 선택</option>
+											<option>삼성카드</option>
+											<option>현대카드</option>
+											<option>롯데카드</option>
+										</select>
+										<select title="할부 개월 선택">
+											<option>할부 개월</option>
+											<option>3</option>
+											<option>6</option>
+											<option>12</option>
+										</select>
+										<select title="할부 개월 선택" disabled>
+											<option>할부 개월</option>
+											<option>3</option>
+											<option>6</option>
+											<option>12</option>
+										</select>
+									</dd>
+								</dl>
 								<div class="cashSelect">
 									<input type="checkbox" class="default" id="cash">
 									<label for="cash">현금영수증 발급신청</label>
@@ -356,6 +380,30 @@
 											<option>현금영수증 카드</option>
 											<option>모바일 카드</option>
 										</select>
+										<input type="text" placeholder="번호 입력" title="번호 입력">
+										<input type="text" placeholder="번호 입력" title="번호 입력">
+										<input type="text" placeholder="번호 입력" title="번호 입력">
+									</div>
+									<div>
+										<select title="현금영수증 발급 선택">
+											<option>개인 소득 공제</option>
+											<option>사업자 증빙 지출</option>
+											<option>현금영수증 카드</option>
+											<option>모바일 카드</option>
+										</select>
+										<input type="text" placeholder="번호 입력" title="번호 입력">
+										<input type="text" placeholder="번호 입력" title="번호 입력">
+										<input type="text" placeholder="번호 입력" title="번호 입력">
+										<input type="text" placeholder="번호 입력" title="번호 입력">
+									</div>
+									<div>
+										<select title="현금영수증 발급 선택">
+											<option>개인 소득 공제</option>
+											<option>사업자 증빙 지출</option>
+											<option>현금영수증 카드</option>
+											<option>모바일 카드</option>
+										</select>
+										<input type="text" placeholder="번호 입력" title="번호 입력">
 										<input type="text" placeholder="번호 입력" title="번호 입력">
 										<input type="text" placeholder="번호 입력" title="번호 입력">
 										<input type="text" placeholder="번호 입력" title="번호 입력">
@@ -417,15 +465,15 @@
 						</dl>
 						<dl>
 							<dt>VIP 할인</dt>
-							<dd>-10,000원</dd>
+							<dd><strong>-10,000원</strong></dd>
 						</dl>
 						<dl>
 							<dt>포인트 사용</dt>
-							<dd>-10,000원</dd>
+							<dd><strong>-10,000원</strong></dd>
 						</dl>
 						<dl class="total">
 							<dt>총 결제예정 금액</dt>
-							<dd><strong>92,000원</strong></dd>
+							<dd>92,000원</dd>
 						</dl>
 						<button type="button" disabled>결제하기</button>
 						<div class="agree">
