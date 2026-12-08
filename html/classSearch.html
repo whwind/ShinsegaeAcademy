@@ -209,7 +209,7 @@
 				</ul>
 			</div>
 			<div class="explore">
-				<ul>
+				<ul class="thumbnail">
 					<li class="grid01">
 						<a href="#">
 							<h6>Craft</h6>
@@ -265,231 +265,202 @@
 						</a>
 					</li>
 				</ul>
+				<ul class="tab">
+					<li class="on">
+						<a href="#">전체</a>
+					</li>
+					<li>
+						<a href="#">Signature</a>
+					</li>
+					<li>
+						<a href="#">Liberal Arts</a>
+					</li>
+					<li>
+						<a href="#">Music & Dance</a>
+					</li>
+					<li>
+						<a href="#">Wellness</a>
+					</li>
+					<li>
+						<a href="#">Craft</a>
+					</li>
+					<li>
+						<a href="#">Cooking & Tasting</a>
+					</li>
+					<li>
+						<a href="#">Community</a>
+					</li>
+					<li>
+						<a href="#">Baby & Kids</a>
+					</li>
+					<li>
+						<a href="#">Family</a>
+					</li>
+				</ul>
 			</div>
 			<section class="searchWrap">
 				<div class="search">
 					<fieldset>
-						<button type="button" class="fillter">필터접기</button>
-						<div class="title">
-							<p><span class="webHidden">필터</span><span class="blind">강좌검색</span></p>
-							<button type="button">초기화</button>
+						<div class="blind">
+							<input type="text" placeholder="콘텐츠명이나 마스터 이름으로 찾아보세요.">
+							<button type="button" class="searchBtn">검색</button>
+							<button type="button" class="fillterOpenMb">필터펼치기<strong>9</strong></button>
+							<button type="button" class="fillterCloseMb">접기</button>
 						</div>
-						<div class="spot">
-							<label for="branch">학기 · 점포</label>
-							<select id="branch">
-								<option>봄</option>
-								<option>여름</option>
-								<option>가을</option>
-								<option>겨울</option>
-							</select>
-							<select>
-								<option>스타필드 하남점</option>
-							</select>
+						<div class="searchFixed">
+							<button type="button" class="fillterClose webHidden">필터접기</button>
+							<div class="title">
+								<p><span class="webHidden">필터</span><span class="blind">강좌검색</span></p>
+								<button type="button">초기화</button>
+							</div>
+							<div class="spot">
+								<label for="branch">학기 · 점포</label>
+								<select id="branch">
+									<option>봄</option>
+									<option>여름</option>
+									<option>가을</option>
+									<option>겨울</option>
+								</select>
+								<select>
+									<option>온라인 줌 아카데미</option>
+								</select>
+							</div>
+							<dl>
+								<dt>요일<strong>999</strong></dt>
+								<dd class="box wide">
+									<input id="monday" type="checkbox" disabled />
+									<label for="monday">월</label>
+									<input id="tuesday" type="checkbox" disabled />
+									<label for="tuesday">화</label>
+									<input id="wednesday" type="checkbox" disabled checked />
+									<label for="wednesday">수</label>
+									<input id="thursday" type="checkbox" disabled />
+									<label for="thursday">목</label>
+									<input id="friday" type="checkbox" disabled />
+									<label for="friday">금</label>
+									<input id="saturday" type="checkbox" disabled />
+									<label for="saturday">토</label>
+									<input id="sunday" type="checkbox" disabled />
+									<label for="sunday">일</label>
+								</dd>
+								<dd>
+									<input type="checkbox" class="default" id="day1" disabled>
+									<label for="day1">평일만</label>
+									<input type="checkbox" class="default" id="day2" disabled>
+									<label for="day2">주말만</label>
+								</dd>
+							</dl>
+							<dl>
+								<dt>시간<strong>999</strong></dt>
+								<dd class="box wide">
+									<input id="time1" type="checkbox" disabled />
+									<label for="time1">오전<br>~12시</label>
+									<input id="time2" type="checkbox" disabled />
+									<label for="time2">오후<br>12~18시</label>
+									<input id="time3" type="checkbox" disabled checked />
+									<label for="time3">저녁<br>(18시 이후)</label>
+								</dd>
+							</dl>
+							<dl>
+								<dt>수강대상<strong>999</strong></dt>
+								<dd class="wide half">
+									<input id="free" type="checkbox" disabled />
+									<label for="free">프리맘</label>
+									<input id="senior" type="checkbox" disabled />
+									<label for="senior">시니어</label>
+									<input id="man" type="checkbox" disabled />
+									<label for="man">남성</label>
+									<input id="couple" type="checkbox" disabled />
+									<label for="couple">커플</label>
+									<input id="family1" type="checkbox" disabled />
+									<label for="family1">임산부</label>
+									<input id="daddy" type="checkbox" disabled checked />
+									<label for="daddy">위드맘<br>(대디)</label>
+									<input id="kids" type="checkbox" disabled checked />
+									<label for="kids">키즈</label>
+									<input id="family" type="checkbox" disabled />
+									<label for="family">패밀리</label>
+								</dd>
+							</dl>
+							<div class="other">
+								<input type="checkbox" class="default" id="other1" disabled>
+								<label for="other1">신청가능</label>
+								<input type="checkbox" class="default" id="other2" disabled>
+								<label for="other2">동반가능</label>
+								<input type="checkbox" class="default" id="other3" disabled>
+								<label for="other3">무료체험권</label>
+								<input type="checkbox" class="default" id="other4" disabled>
+								<label for="other4">One day only</label>
+							</div>
+							<button type="button" class="searchBtn">필터 적용</button>
 						</div>
-						<dl>
-							<dt>요일<strong>999</strong></dt>
-							<dd class="box wide">
-								<input id="monday" type="checkbox" />
-								<label for="monday">월</label>
-								<input id="tuesday" type="checkbox" />
-								<label for="tuesday">화</label>
-								<input id="wednesday" type="checkbox" checked />
-								<label for="wednesday">수</label>
-								<input id="thursday" type="checkbox" />
-								<label for="thursday">목</label>
-								<input id="friday" type="checkbox" />
-								<label for="friday">금</label>
-								<input id="saturday" type="checkbox" />
-								<label for="saturday">토</label>
-								<input id="sunday" type="checkbox" />
-								<label for="sunday">일</label>
-							</dd>
-							<dd>
-								<input type="checkbox" class="default" id="day1">
-								<label for="day1">평일만</label>
-								<input type="checkbox" class="default" id="day2">
-								<label for="day2">주말만</label>
-							</dd>
-						</dl>
-						<dl>
-							<dt>시간<strong>999</strong></dt>
-							<dd class="box wide">
-								<input id="time1" type="checkbox" />
-								<label for="time1">오전<br>~12시</label>
-								<input id="time2" type="checkbox" />
-								<label for="time2">오후<br>12~18시</label>
-								<input id="time3" type="checkbox" checked />
-								<label for="time3">저녁<br>(18시 이후)</label>
-							</dd>
-						</dl>
-						<dl>
-							<dt>수강대상<strong>999</strong></dt>
-							<dd class="wide half">
-								<input id="free" type="checkbox" />
-								<label for="free">프리맘</label>
-								<input id="senior" type="checkbox" />
-								<label for="senior">시니어</label>
-								<input id="man" type="checkbox" />
-								<label for="man">남성</label>
-								<input id="couple" type="checkbox" />
-								<label for="couple">커플</label>
-								<input id="family1" type="checkbox" />
-								<label for="family1">임산부</label>
-								<input id="daddy" type="checkbox" checked />
-								<label for="daddy">위드맘<br>(대디)</label>
-								<input id="kids" type="checkbox" checked />
-								<label for="kids">키즈</label>
-								<input id="family" type="checkbox" />
-								<label for="family">패밀리</label>
-							</dd>
-						</dl>
-						<div class="other">
-							<input type="checkbox" class="default" id="other1">
-							<label for="other1">신청가능</label>
-							<input type="checkbox" class="default" id="other2">
-							<label for="other2">동반가능</label>
-							<input type="checkbox" class="default" id="other3">
-							<label for="other3">무료체험권</label>
-							<input type="checkbox" class="default" id="other4">
-							<label for="other4">One day only</label>
-						</div>
-						<button type="button" class="searchBtn">필터 적용</button>
 					</fieldset>
 				</div>
 				<div class="list">
-					<h4>먼저 보시면 좋을 강좌</h4>
-					<div class="swiper">
-						<ul class="swiper-wrapper">
-							<li class="swiper-slide">
-								<figure><img src="../resources/images/sample_featu02.png" alt="강좌 이미지" /></figure>
-								<div class="class">
-									<strong>Cooking</strong>
-									<!--
-									<div class="heartToggle">
-										<input type="checkbox" id="heart01">
-										<label for="heart01"><div>좋아요</div></label>
-									</div>
-									-->
-								</div>
-								<h6>손으로 빚는 우리 떡과 다과 손으로 빚는 우리 떡과 다과 손으로 빚는 우리 떡과 다과</h6>
+					<fieldset>
+						<button type="button" class="fillterOpen">필터펼치기<strong>9</strong></button>
+						<input type="text" placeholder="콘텐츠명이나 마스터 이름으로 찾아보세요.">
+						<button type="button" class="searchBtn">검색</button>
+					</fieldset>
+					<div class="thumList">
+						<ul>
+							<li>
+								<figure><img src="../resources/images/sampl_search.png" alt="강좌 이미지" /></figure>
+								<strong>Cooking & Tasting</strong>
 								<dl>
-									<dt>김하늘  </dt>
-									<dd>2026.09.01~2026.11.10 (총 10회) · 화 10:30~12:00</dd>
+									<dt>재즈 밴드 라이브 공연 재즈 밴드 라이브 공연 재즈 밴드 라이브 공연 재즈 밴드 라이브 공연 재즈 밴드 라이브 공연 재즈 밴드 라이브 공연</dt>
+									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 								<div class="choice">
 									<strong>87,000원</strong>
 									<button type="button">담기</button>
-									<a href="#">수강신청</a>
+									<a href="#">신청</a>
 								</div>
 							</li>
-							<li class="swiper-slide">
-								<figure><img src="../resources/images/sample_featu02.png" alt="강좌 이미지" /></figure>
-								<div class="class">
-									<strong>Cooking</strong>
-								</div>
-								<h6>손으로 빚는 우리 떡과 다과 손으로 빚는 우리 떡과 다과 손으로 빚는 우리 떡과 다과</h6>
+							<li>
+								<figure><img src="../resources/images/sampl_search.png" alt="강좌 이미지" /></figure>
+								<strong>Cooking & Tasting</strong>
 								<dl>
-									<dt>김하늘  </dt>
-									<dd>2026.09.01~2026.11.10 (총 10회) · 화 10:30~12:00</dd>
+									<dt>재즈 밴드 라이브 공연</dt>
+									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 								<div class="choice">
 									<strong>87,000원</strong>
 									<button type="button">담기</button>
-									<a href="#">수강신청</a>
+									<a href="#">신청</a>
 								</div>
 							</li>
-							<li class="swiper-slide">
-								<figure><img src="../resources/images/sample_featu02.png" alt="강좌 이미지" /></figure>
-								<div class="class">
-									<strong>Cooking</strong>
-								</div>
-								<h6>손으로 빚는 우리 떡과 다과 손으로 빚는 우리 떡과 다과 손으로 빚는 우리 떡과 다과</h6>
+							<li>
+								<figure><img src="../resources/images/sampl_search.png" alt="강좌 이미지" /></figure>
+								<strong>Cooking & Tasting</strong>
 								<dl>
-									<dt>김하늘  </dt>
-									<dd>2026.09.01~2026.11.10 (총 10회) · 화 10:30~12:00</dd>
+									<dt>재즈 밴드 라이브 공연</dt>
+									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 								<div class="choice">
 									<strong>87,000원</strong>
 									<button type="button">담기</button>
-									<a href="#">수강신청</a>
+									<a href="#">신청</a>
 								</div>
 							</li>
-							<li class="swiper-slide">
-								<figure><img src="../resources/images/sample_featu02.png" alt="강좌 이미지" /></figure>
-								<div class="class">
-									<strong>Cooking</strong>
-								</div>
-								<h6>손으로 빚는 우리 떡과 다과 손으로 빚는 우리 떡과 다과 손으로 빚는 우리 떡과 다과</h6>
+							<li>
+								<figure><img src="../resources/images/sampl_search.png" alt="강좌 이미지" /></figure>
+								<strong>Cooking & Tasting</strong>
 								<dl>
-									<dt>김하늘  </dt>
-									<dd>2026.09.01~2026.11.10 (총 10회) · 화 10:30~12:00</dd>
+									<dt>재즈 밴드 라이브 공연</dt>
+									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 								<div class="choice">
 									<strong>87,000원</strong>
 									<button type="button">담기</button>
-									<a href="#">수강신청</a>
-								</div>
-							</li>
-							<li class="swiper-slide">
-								<figure><img src="../resources/images/sample_featu02.png" alt="강좌 이미지" /></figure>
-								<div class="class">
-									<strong>Cooking</strong>
-								</div>
-								<h6>손으로 빚는 우리 떡과 다과 손으로 빚는 우리 떡과 다과 손으로 빚는 우리 떡과 다과</h6>
-								<dl>
-									<dt>김하늘  </dt>
-									<dd>2026.09.01~2026.11.10 (총 10회) · 화 10:30~12:00</dd>
-								</dl>
-								<div class="choice">
-									<strong>87,000원</strong>
-									<button type="button">담기</button>
-									<a href="#">수강신청</a>
-								</div>
-							</li>
-							<li class="swiper-slide">
-								<figure><img src="../resources/images/sample_featu02.png" alt="강좌 이미지" /></figure>
-								<div class="class">
-									<strong>Cooking</strong>
-								</div>
-								<h6>손으로 빚는 우리 떡과 다과 손으로 빚는 우리 떡과 다과 손으로 빚는 우리 떡과 다과</h6>
-								<dl>
-									<dt>김하늘  </dt>
-									<dd>2026.09.01~2026.11.10 (총 10회) · 화 10:30~12:00</dd>
-								</dl>
-								<div class="choice">
-									<strong>87,000원</strong>
-									<button type="button">담기</button>
-									<a href="#">수강신청</a>
-								</div>
-							</li>
-							<li class="swiper-slide">
-								<figure><img src="../resources/images/sample_featu02.png" alt="강좌 이미지" /></figure>
-								<div class="class">
-									<strong>Cooking</strong>
-								</div>
-								<h6>손으로 빚는 우리 떡과 다과 손으로 빚는 우리 떡과 다과 손으로 빚는 우리 떡과 다과</h6>
-								<dl>
-									<dt>김하늘  </dt>
-									<dd>2026.09.01~2026.11.10 (총 10회) · 화 10:30~12:00</dd>
-								</dl>
-								<div class="choice">
-									<strong>87,000원</strong>
-									<button type="button">담기</button>
-									<a href="#">수강신청</a>
+									<a href="#">신청</a>
 								</div>
 							</li>
 						</ul>
 					</div>
 					<div class="sortWrap">
-						<div class="hash">
-							<button type="button">요일 전체</button>
-							<button type="button">시간 전체</button>
-							<button type="button">성인</button>
-							<button type="button">키즈</button>
-						</div>
 						<div class="sort">
-							<p><strong>570</strong>개의 강좌가 있습니다.</p>
-							<button type="button" class="fillter webHidden">필터 접기</button>
+							<h5>콘텐츠 목록<span>겨울학기</span><em>강남점</em></h5>
 							<select>
 								<option>마감임박순</option>
 								<option>접수중</option>
@@ -497,94 +468,151 @@
 								<option>새강좌</option>
 							</select>
 						</div>
+						<div class="hash">
+							<button type="button">수요일</button>
+							<button type="button">저녁 (18시 이후)</button>
+							<button type="button">패밀리</button>
+							<button type="button">키즈</button>
+							<a href="#">모두삭제</a>
+						</div>
 					</div>
 					<ul class="blogList">
 						<li>
+							<dl>
+								<dt>10.12</dt>
+								<dd>목요일</dd>
+							</dl>
 							<div class="lecture">
-								<strong>Cooking</strong>
+								<strong>Signature</strong>
 								<dl>
 									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
-									<dd><strong>김서연 셰프</strong><em>2026.09.01~2026.11.10 (총 10회)</em><span>화 10:30~12:00</span></dd>
+									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 							</div>
-							<div class="choice">
+							<div class="price">
 								<strong>87,000원</strong>
+							</div>
+							<div class="choice">
 								<button>담기</button>
-								<a href="#">수강신청</a>
+								<a href="#">신청</a>
+							</div>
+						</li>
+						<li class="end">
+							<dl>
+								<dt>10.12</dt>
+								<dd>목요일</dd>
+							</dl>
+							<div class="lecture">
+								<strong>Signature</strong>
+								<dl>
+									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
+									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
+								</dl>
+							</div>
+							<div class="price">
+								<strong>87,000원</strong>
+								<span>정원마감, 대기가능</span>
+							</div>
+							<div class="choice">
+								<a href="#">마감</a>
+							</div>
+						</li>
+						<li class="wait">
+							<dl>
+								<dt>10.12</dt>
+								<dd>목요일</dd>
+							</dl>
+							<div class="lecture">
+								<strong>Signature</strong>
+								<dl>
+									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
+									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
+								</dl>
+							</div>
+							<div class="price">
+								<strong>87,000원</strong>
+							</div>
+							<div class="choice">
+								<button>담기</button>
+								<a href="#">대기중</a>
+							</div>
+						</li>
+						<li class="appli">
+							<dl>
+								<dt>10.12</dt>
+								<dd>목요일</dd>
+							</dl>
+							<div class="lecture">
+								<strong>Signature</strong>
+								<dl>
+									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
+									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
+								</dl>
+							</div>
+							<div class="price">
+								<strong>87,000원</strong>
+							</div>
+							<div class="choice">
+								<button>담기</button>
+								<a href="#">대기신청</a>
 							</div>
 						</li>
 						<li>
-							<!--
-							<div class="class">
-								<strong>Cooking</strong>
-								<div class="heartToggle">
-									<input type="checkbox" id="heart08">
-									<label for="heart08"><div>좋아요</div></label>
-								</div>
-							</div>
-							-->
+							<dl>
+								<dt>10.12</dt>
+								<dd>목요일</dd>
+							</dl>
 							<div class="lecture">
-								<strong>Cooking</strong>
+								<strong>Signature</strong>
 								<dl>
 									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
-									<dd><strong>김서연 셰프</strong><em>2026.09.01~2026.11.10 (총 10회)</em><span>화 10:30~12:00</span></dd>
+									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 							</div>
-							<div class="choice">
-								<strong>87,000원</strong>
-								<button>담기</button>
-								<a href="#">수강신청</a>
+							<div class="online">
+								<a href="#">자료 다운로드</a>
+								<button type="button">콘텐츠 다시보기</button>
+								<button type="button" class="connect">강의 접속</button>
 							</div>
 						</li>
-						<li>
+						<li class="end">
+							<dl>
+								<dt>10.12</dt>
+								<dd>목요일</dd>
+							</dl>
 							<div class="lecture">
-								<strong>Cooking</strong>
+								<strong>Signature</strong>
 								<dl>
 									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
-									<dd><strong>김서연 셰프</strong><em>2026.09.01~2026.11.10 (총 10회)</em><span>화 10:30~12:00</span></dd>
+									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 							</div>
-							<div class="choice">
-								<strong>87,000원</strong>
-								<button>담기</button>
-								<a href="#">수강신청</a>
-							</div>
-						</li>
-						<li>
-							<div class="lecture">
-								<strong>Cooking</strong>
-								<dl>
-									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
-									<dd><strong>김서연 셰프</strong><em>2026.09.01~2026.11.10 (총 10회)</em><span>화 10:30~12:00</span></dd>
-								</dl>
-							</div>
-							<div class="choice">
-								<strong>87,000원</strong>
-								<button>담기</button>
-								<a href="#">수강신청</a>
-							</div>
-						</li>
-						<li>
-							<div class="lecture">
-								<strong>Cooking</strong>
-								<dl>
-									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
-									<dd><strong>김서연 셰프</strong><em>2026.09.01~2026.11.10 (총 10회)</em><span>화 10:30~12:00</span></dd>
-								</dl>
-							</div>
-							<div class="choice">
-								<strong>87,000원</strong>
-								<button>담기</button>
-								<a href="#">수강신청</a>
+							<div class="online">
+								<button type="button" class="connect">콘텐츠 종료</button>
 							</div>
 						</li>
 					</ul>
-					<p>검색 결과가 없습니다.</p>
+					<div class="noData">
+						<dl>
+							<dt>조건에 맞는 콘텐츠가 없습니다</dt>
+							<dd>요일이나 시간 조건을 줄이면 더 많은 콘텐츠를 볼 수 있습니다.</dd>
+						</dl>
+						<button type="button">필터 초기화</button>
+					</div>
 					<div class="paging">
-						<a href="#" class="prev">이전</a>
-						<span>Page</span>
-						<input type="text" value="1" />
-						<span>of <em>10</em></span>
+						<a href="#" class="prev disabled">이전</a>
+						<div>
+							<a href="#" class="on">1</a>
+							<a href="#">2</a>
+							<a href="#">3</a>
+							<a href="#">4</a>
+							<a href="#">5</a>
+							<a href="#">6</a>
+							<a href="#">7</a>
+							<a href="#">8</a>
+							<a href="#">9</a>
+							<a href="#">10</a>
+						</div>
 						<a href="#" class="next">다음</a>
 					</div>
 				</div>
@@ -639,28 +667,37 @@
 	
 	<script src="../resources/js/common.js"></script>
 	<script>
-		var fillter = document.querySelector('.fillter');
-		var searchWrap = document.querySelector('.searchWrap');
-		fillter.addEventListener('click', function (e) {
-			searchWrap.classList.toggle('on');
-			if (searchWrap.classList.contains('on')) {
-				this.innerText = '필터 펼치기';
-			} else {
-				this.innerText = '필터 접기';
-			}
-		});
+		var widthChk = document.querySelector('header');
+		if (widthChk.offsetWidth > 1599){
+			var fillterOpen = document.querySelector('.fillterOpen');
+			var fillterClose = document.querySelector('.fillterClose');
+			var searchWrap = document.querySelector('.searchWrap');
+			fillterOpen.addEventListener('click', function (e) {
+				searchWrap.classList.remove('on');
+			});
+			fillterClose.addEventListener('click', function (e) {
+				searchWrap.classList.add('on');
+			});
 
-		var fillterM = document.querySelector('.searchWrap .open');
-		var searchWrap = document.querySelector('.searchWrap');
-		fillterM.addEventListener('click', function (e) {
-			searchWrap.classList.toggle('on');
-			if (searchWrap.classList.contains('on')) {
-				this.innerText = '필터 펼치기';
-			console.log('a');
-			} else {
-				this.innerText = '필터 접기';
-			}
-		});
+			var tabFixed = document.querySelector('.explore');
+			var searchFixed = document.querySelector('.searchFixed');
+			window.addEventListener('scroll', function() {
+				var scrollTop = window.scrollY;
+				console.log(scrollTop)
+
+				if (scrollTop > 745) {
+					tabFixed.classList.add('on');
+				} else {
+					tabFixed.classList.remove('on');
+				}
+
+				if (scrollTop > 810) {
+					searchFixed.classList.add('on');
+				} else {
+					searchFixed.classList.remove('on');
+				}
+			});
+		};
 	</script>
 
 </body>
