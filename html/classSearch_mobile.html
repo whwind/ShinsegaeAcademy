@@ -304,7 +304,7 @@
 						<div class="blind">
 							<input type="text" placeholder="콘텐츠명이나 마스터 이름으로 찾아보세요.">
 							<button type="button" class="searchBtn">검색</button>
-							<button type="button" class="fillterOpenMb">필터펼치기<strong>9</strong></button>
+							<button type="button" class="fillterOpenMb on">필터펼치기<strong>9</strong></button>
 							<button type="button" class="fillterCloseMb">접기</button>
 						</div>
 						<div class="searchFixed">
@@ -397,14 +397,14 @@
 					</fieldset>
 				</div>
 				<div class="list">
-					<fieldset>
+					<fieldset class="webHidden">
 						<button type="button" class="fillterOpen">필터펼치기<strong>9</strong></button>
 						<input type="text" placeholder="콘텐츠명이나 마스터 이름으로 찾아보세요.">
 						<button type="button" class="searchBtn">검색</button>
 					</fieldset>
 					<div class="thumList">
-						<ul>
-							<li>
+						<ul class="swiper-wrapper">
+							<li class="swiper-slide">
 								<figure><img src="../resources/images/sampl_search.png" alt="강좌 이미지" /></figure>
 								<strong>Cooking & Tasting</strong>
 								<dl>
@@ -417,7 +417,7 @@
 									<a href="#">신청</a>
 								</div>
 							</li>
-							<li>
+							<li class="swiper-slide">
 								<figure><img src="../resources/images/sampl_search.png" alt="강좌 이미지" /></figure>
 								<strong>Cooking & Tasting</strong>
 								<dl>
@@ -430,7 +430,7 @@
 									<a href="#">신청</a>
 								</div>
 							</li>
-							<li>
+							<li class="swiper-slide">
 								<figure><img src="../resources/images/sampl_search.png" alt="강좌 이미지" /></figure>
 								<strong>Cooking & Tasting</strong>
 								<dl>
@@ -443,7 +443,7 @@
 									<a href="#">신청</a>
 								</div>
 							</li>
-							<li>
+							<li class="swiper-slide">
 								<figure><img src="../resources/images/sampl_search.png" alt="강좌 이미지" /></figure>
 								<strong>Cooking & Tasting</strong>
 								<dl>
@@ -457,6 +457,11 @@
 								</div>
 							</li>
 						</ul>
+						<div class="swiperBtn blind">
+							<button type="button" class="swiperPrev">이전</button>
+							<div class="swiper-pagination"></div>
+							<button type="button" class="swiperNext">다음</button>
+						</div>
 					</div>
 					<div class="sortWrap">
 						<div class="sort">
@@ -473,7 +478,7 @@
 							<button type="button">저녁 (18시 이후)</button>
 							<button type="button">패밀리</button>
 							<button type="button">키즈</button>
-							<a href="#">모두삭제</a>
+							<a href="#" class="webHidden">모두삭제</a>
 						</div>
 					</div>
 					<ul class="blogList">
@@ -486,7 +491,7 @@
 								<strong>Signature</strong>
 								<dl>
 									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
-									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
+									<dd><span class="webHidden">11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 							</div>
 							<div class="price">
@@ -506,7 +511,7 @@
 								<strong>Signature</strong>
 								<dl>
 									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
-									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
+									<dd><span class="webHidden">11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 							</div>
 							<div class="price">
@@ -526,7 +531,7 @@
 								<strong>Signature</strong>
 								<dl>
 									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
-									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
+									<dd><span class="webHidden">11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 							</div>
 							<div class="price">
@@ -546,7 +551,7 @@
 								<strong>Signature</strong>
 								<dl>
 									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
-									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
+									<dd><span class="webHidden">11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 							</div>
 							<div class="price">
@@ -566,7 +571,7 @@
 								<strong>Signature</strong>
 								<dl>
 									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
-									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
+									<dd><span class="webHidden">11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 							</div>
 							<div class="online">
@@ -584,7 +589,7 @@
 								<strong>Signature</strong>
 								<dl>
 									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
-									<dd><span>11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
+									<dd><span class="webHidden">11.12 − 11.19</span><span>목 10:30 − 12:00</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 							</div>
 							<div class="online">
@@ -595,7 +600,7 @@
 					<div class="noData">
 						<dl>
 							<dt>조건에 맞는 콘텐츠가 없습니다</dt>
-							<dd>요일이나 시간 조건을 줄이면 더 많은 콘텐츠를 볼 수 있습니다.</dd>
+							<dd>요일이나 시간 조건을 줄이면<br class="blind"> 더 많은 콘텐츠를 볼 수 있습니다.</dd>
 						</dl>
 						<button type="button">필터 초기화</button>
 					</div>
@@ -607,11 +612,6 @@
 							<a href="#">3</a>
 							<a href="#">4</a>
 							<a href="#">5</a>
-							<a href="#">6</a>
-							<a href="#">7</a>
-							<a href="#">8</a>
-							<a href="#">9</a>
-							<a href="#">10</a>
 						</div>
 						<a href="#" class="next">다음</a>
 					</div>
@@ -665,6 +665,7 @@
 		</footer>
 	</div>
 	
+	<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
 	<script src="../resources/js/common_mobile.js"></script>
 	<script>
 		var widthChk = document.querySelector('header');
@@ -697,7 +698,46 @@
 					searchFixed.classList.remove('on');
 				}
 			});
-		};
+		} else if (widthChk.offsetWidth < 1204) {
+			// Swiper
+			var swiper = new Swiper('.thumList', {
+				slidesPerView: 'auto',
+				pagination: {
+					el: '.swiper-pagination',
+					clickable: true,
+				},
+				navigation: {
+					nextEl: '.swiperNext',
+					prevEl: '.swiperPrev',
+				},
+			});
+
+			var fillterOpen = document.querySelector('.fillterOpenMb');
+			var fillterClose = document.querySelector('.fillterCloseMb');
+			var searchFixed = document.querySelector('.searchFixed');
+			fillterOpen.addEventListener('click', function (e) {
+				searchFixed.classList.add('on');
+				fillterClose.classList.add('on');
+				fillterOpen.classList.remove('on');
+			});
+			fillterClose.addEventListener('click', function (e) {
+				searchFixed.classList.remove('on');
+				fillterOpen.classList.add('on');
+				fillterClose.classList.remove('on');
+			});
+			
+			var tabFixed = document.querySelector('.explore');
+			window.addEventListener('scroll', function() {
+				var scrollTop = window.scrollY;
+				console.log(scrollTop);
+
+				if (scrollTop > 500) {
+					tabFixed.classList.add('on');
+				} else {
+					tabFixed.classList.remove('on');
+				}
+			});
+		}
 	</script>
 
 </body>
