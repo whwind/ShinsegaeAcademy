@@ -2401,6 +2401,21 @@ footer {
 				border:1px solid #DBDBDB;
 				background:#fff;
 			}
+			&.kakao {
+				color:#222;
+				line-height:16px;
+				border:0;
+				background:#FEE500;
+				&:before {
+					content:'';
+					display:inline-block;
+					width:16px;
+					height:16px;
+					margin-right:8px;
+					background:url(../images/icon_kakao16.svg) no-repeat 50% 50%;
+					transform:translateY(3px);
+				}
+			}
 			&:disabled {
 				background:#DBDBDB;
 			}

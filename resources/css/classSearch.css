@@ -4,7 +4,7 @@
 .explore {
 	position:relative;
 	width:1600px;
-	margin:0 auto;
+	margin:56px auto 0;
 	.thumbnail {
 		display:grid;
 		grid-template-columns:289px 256px 172px 397px 142px 331px;
