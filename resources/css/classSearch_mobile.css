@@ -734,6 +734,7 @@
 				justify-content:flex-start;
 				align-items:center;
 				gap:0 8px;
+				overflow-x:auto;
 				margin-top:9px;
 				padding:8px 20px 0;
 				border-top:1px solid #DBDBDB;
@@ -746,6 +747,14 @@
 					white-space:nowrap;
 					background:#F7F1E6 url(../images/icon_close14g.svg) no-repeat right 4px center;
 					border:1px solid #F6F3EB;
+				}
+				a {
+					color:#A38348;
+					font-size:12px;
+					font-weight:500;
+					white-space:nowrap;
+					text-decoration:underline;
+					text-underline-offset:2px;
 				}
 			}
 		}
@@ -818,8 +827,9 @@
 						}
 						dd{
 							display:flex;
+							flex-wrap:wrap;
 							align-items:center;
-							gap:0 17px;
+							gap:4px 17px;
 							margin-top:8px;
 							span {
 								position:relative;
@@ -836,6 +846,12 @@
 									width:1px;
 									height:12px;
 									background:#ECECEC;
+								}
+								&:first-of-type {
+									width:100%;
+									&:after {
+										display:none;
+									}
 								}
 								&:last-of-type {
 									&:after {
@@ -971,7 +987,8 @@
 					.online {
 						button {
 							&.connect {
-								width:107px;
+								flex:none;
+								width:102px;
 								padding:0;
 								color:#fff;
 								border-color:#DBDBDB;
@@ -984,42 +1001,33 @@
 					display:flex;
 					justify-content:end;
 					align-items:center;
-					margin-left:auto;
 					gap:0 8px;
+					width:100%;
 					a {
 						position:relative;
-						padding-left:22px;
-						margin-right:32px;
-						color:#A38348;
-						font-size:16px;
-						font-weight:500;
-						text-decoration:underline;
-						text-underline-offset:2px;
-						&:before {
-							content:'';
-							position:absolute;
-							top:0;
-							left:0;
-							width:22px;
-							height:23px;
-							background:url(../images/icon_download03.svg) no-repeat 0 50%;
-						}
+						width:40px;
+						height:40px;
+						text-indent:-9999em;
+						border:1px solid #E3DAC8;
+						border-radius:8px;
+						background:url(../images/icon_download03.svg) no-repeat 50% 50%;
 					}
 					button {
-						width:126px;
-						height:44px;
-						font-size:15px;
+						flex:1;
+						height:40px;
+						font-size:14px;
 						font-weight:500;
-						line-height:42px;
+						line-height:38px;
 						text-align:center;
 						border:1px solid #DBDBDB;
 						border-radius:8px;
 						&.connect {
-							width:107px;
-							padding-right:24px;
+							min-width:102px;
+							padding-right:10px;
 							color:#fff;
 							border-color:#6A4F37;
-							background:#6A4F37 url(../images/arrow_right16w.svg) no-repeat right 12px center;
+							background:#6A4F37 url(../images/arrow_right16w.svg) no-repeat right 7px center;
+							background-size:14px 14px;
 						}
 					}
 				}
