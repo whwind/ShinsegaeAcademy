@@ -383,6 +383,7 @@
 								width:24px;
 								height:24px;
 								background:url(../images/icon_minus24br.svg) no-repeat 50% 50%;
+								transform:rotate(90deg);
 								transition:.5s;
 							}
 						}
@@ -429,7 +430,7 @@
 							}
 							summary {
 								&:before {
-									transform:rotate(90deg);
+									transform:rotate(0deg);
 								}
 							}
 						}

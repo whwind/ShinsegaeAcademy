@@ -906,14 +906,14 @@ main {
 /**************************** main floting ****************************/
 .floting {
 	position:fixed;
-	bottom:50%;
+	bottom:298px;
 	right:50%;
 	z-index:99;
 	display:flex;
 	flex-direction:column;
 	justify-content:flex-start;
 	align-items:flex-end;
-	transform:translateX(810px);
+	transform:translateX(900px);
 	div {
 		display:flex;
 		flex-direction:column;
@@ -942,60 +942,17 @@ main {
 	button {
 		position:relative;
 		overflow:hidden;
-		width:60px;
-		height:60px;
+		width:48px;
+		height:48px;
 		text-indent:-9999em;
-		border-radius:30px;
+		border-radius:24px;
 		box-shadow:3px 3px 3px rgba(100, 100, 100, .1);
 		&.close {
-			background:#F22C2E;
-			&:before {
-				content:'';
-				position:absolute;
-				top:17px;
-				left:29px;
-				width:1px;
-				height:24px;
-				border-right:1px solid #fff;
-				transform:rotate(-45deg);
-			}
-			&:after {
-				content:'';
-				position:absolute;
-				top:18px;
-				left:29px;
-				width:1px;
-				height:25px;
-				border-right:1px solid #fff;
-				transform:rotate(45deg);
-			}
+			background:url(../images/icon_float_menu.svg) no-repeat 50% 50%;
 		}
 		&.top {
-			margin-top:24px;
-			background:#fff;
-			&:before {
-				content:'';
-				position:absolute;
-				top:19px;
-				left:27px;
-				width:6px;
-				height:6px;
-				border-top:1px solid #000;
-				border-right:1px solid #000;
-				transform:rotate(-45deg);
-			}
-			&:after {
-				content:'';
-				position:absolute;
-				top:32%;
-				left:30px;
-				width:1px;
-				height:24px;
-				background:#000;
-			}
-			&:hover {
-				background-color:#EEE6D8;
-			}
+			margin-top:16px;
+			background:url(../images/icon_float_top.svg) no-repeat 50% 50%;
 		}
 	}
 	&.off {
