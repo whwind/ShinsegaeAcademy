@@ -1,6 +1,5 @@
 
-// 첫 번째 Swiper
-
+// Swiper
 var swiper = new Swiper('.swiper', {
 	slidesPerView: 1,
 	spaceBetween: 0,
@@ -23,25 +22,45 @@ var swiper = new Swiper('.swiper', {
 	},
 });
 
-// 스크롤 시 첫 화면에서 두 번째 화면으로 이동
-/*
-var scrollCheck = true;
-var vh = window.innerHeight;
-window.addEventListener('scroll', function(){
-	if(scrollCheck){
-		window.scrollTo({
-			top:vh,
-			behavior: 'smooth'
-		});
-		scrollCheck = false;
+var swiper2 = new Swiper('.moment', {
+	slidesPerView: 1,
+	spaceBetween: 0,
+	effect: 'fade',
+	fadeEffect: {
+		crossFade: true
+	},
+	loop: true,
+	autoplay: {
+		delay: 5000,
+		disableOnInteraction: false
+	},
+	pagination: {
+		el: '.swiper-pagination',
+		clickable: true,
+	},
+	navigation: {
+		nextEl: '.swiperNext',
+		prevEl: '.swiperPrev',
+	},
+});
+
+// 스크롤 시
+var widthChk = document.querySelector('header');
+var nav = document.querySelector('.nav');
+window.addEventListener('scroll', function() {
+	var scrollTop = window.scrollY;
+	console.log(scrollTop);
+	if (scrollTop > 100) {
+		nav.classList.add('on');
+	} else {
+		nav.classList.remove('on');
 	}
 });
-*/
 
 // 메인 메뉴
 var navBtn = document.querySelectorAll('header .activeSub > li > a');
 var navSub = document.querySelectorAll('header .activeSub > li > div');
-if(document.querySelector('header').scrollWidth >= 1920){
+if(document.querySelector('header .nav').scrollWidth >= 1280){
 	navBtn.forEach(function(el, idx) {
 		el.addEventListener('mouseenter', function(e){
 			navSub.forEach(function(e,ix){
@@ -54,13 +73,13 @@ if(document.querySelector('header').scrollWidth >= 1920){
 		});
 	});
 
-	document.querySelector('nav').addEventListener('mouseleave', function(e){
+	document.querySelector('.nav').addEventListener('mouseleave', function(e){
 		console.log('a');
 		navSub.forEach(function(el){
 			el.classList.remove('on');
 		})
 	});
-}
+};
 
 // 띠배너 여부
 var lineBtn = document.querySelector('.line-btn');

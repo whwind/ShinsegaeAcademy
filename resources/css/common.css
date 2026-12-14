@@ -767,11 +767,13 @@ header {
 							text-indent:-9999px;
 						}
 						&.login {
-							background:url(../images/mobile_icon_login.svg) no-repeat 50% 50%;
-						}
+							background:url(../images/header_my01.svg) no-repeat 50% 50%;
+							&:hover {
+								background:url(../images/header_my03.svg) no-repeat 50% 50%;
+							}
 						&.cart {
 							text-indent:0;
-							background:url(../images/mobile_icon_cart01.svg) no-repeat 50% 50%;
+							background:url(../images/header_cart01.svg) no-repeat 50% 50%;
 							&:before {
 								content:'';
 								position:absolute;
@@ -780,6 +782,9 @@ header {
 								width:1px;
 								height:16px;
 								background:#ECECEC;
+							}
+							&:hover {
+								background:url(../images/header_cart03.svg) no-repeat 50% 50%;
 							}
 							span {
 								position:absolute;
@@ -796,7 +801,7 @@ header {
 							}
 						}
 						&.logout {
-							background:url(../images/mobile_icon_logout.svg) no-repeat 50% 50%;
+							background:url(../images/header_login01.svg) no-repeat 50% 50%;
 							&:before {
 								content:'';
 								position:absolute;
@@ -805,6 +810,9 @@ header {
 								width:1px;
 								height:16px;
 								background:#ECECEC;
+							}
+							&:hover {
+								background:url(../images/header_login03.svg) no-repeat 50% 50%;
 							}
 						}
 					}

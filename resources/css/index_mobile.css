@@ -192,14 +192,14 @@ body, a {
 header {
 	position:relative;
 	width:100vw;
-	height:100vh;
+	height:calc(100vh - 49px);
 	background:url(../images/sample_index.png) no-repeat 50% 50%;
 	background-size:cover;
 	&:after {
 		content:'';
 		position:absolute;
 		z-index:10;
-		bottom:66px;
+		bottom:17px;
 		left:50%;
 		transform:translateX(-50%);
 		width:29px;
@@ -1051,6 +1051,46 @@ main {
 	}
 }
 
+/**************************** main catalog ****************************/
+.catalog {
+	display:flex;
+	flex-direction:column;
+	align-items:start;
+	gap:18px 0;
+	width:100%;
+	padding:62px 0 27px 24px;
+	background:url(../images/sample_banner02.png) no-repeat 0 50%;
+	background-size:cover;
+	transition:padding .5s;
+	@media (min-width:1600px) {
+		padding-left:160px;
+	}
+	dl {
+		dt {
+			font-size:18px;
+			font-weight:600;
+			line-height:22px;
+		}
+		dd {
+			margin-top:3px;
+			font-size:12px;
+			font-weight:500;
+			line-height:17px;
+		}
+	}
+	a {
+		padding-right:20px;
+		color:#6A4F37;
+		font-size:12px;
+		font-weight:500;
+		line-height:12px;
+		text-decoration:underline;
+		text-underline-offset:2px;
+		background:url(../images/arrow_right16.svg) no-repeat 100% 50%;
+		background-size:12px;
+	}
+}
+
 /**************************** main floting ****************************/
 .floting {
 	position:fixed;
@@ -1302,9 +1342,111 @@ section .swiper {
 	}
 }
 
+/**************************** .moment ****************************/
+.moment {
+	position:relative;
+	width:100%;
+	margin-top:64px;
+	.swiper-wrapper {
+		display:flex;
+		position:relative;
+		z-index: 1;
+		width:100%;
+		.swiper-slide {
+			flex-shrink:0;
+			position:relative;
+			width:100%;
+			height:273px;
+			padding-top:110px;
+			figure {
+				position:absolute;
+				top:0;
+				left:0;
+				z-index:-1;
+				overflow:hidden;
+				width:100%;
+				height:100%;
+				img {
+					width:100%;
+					height:100%;
+					object-fit:cover;
+				}
+			}
+			p {
+				color:#fff;
+				font-size:18px;
+				font-weight:700;
+				line-height:38px;
+				text-align:center;
+				span {
+					color:#F22C2D;
+					font-size:32px;
+				}
+			}
+		}
+	}
+	.swiperBtn {
+		display:flex;
+		justify-content:center;
+		align-items:center;
+		gap:0 16px;
+		position:absolute;
+		bottom:24px;
+		left:50%;
+		z-index:1;
+		transform:translateX(-50%);
+		.swiper-pagination {
+			display:flex;
+			justify-content:center;
+			align-items:center;
+			overflow:hidden;
+			height:4px;
+			border-radius:2px;
+			span {
+				width:28px;
+				height:2px;
+				background:#BDBDBD;
+				cursor:pointer;
+				&.swiper-pagination-bullet-active {
+					background:#F22C2D;
+					border-radius:2px;
+				}
+			}
+		}
+		button {
+			position:relative;
+			width:14px;
+			height:14px;
+			text-indent:-9999em;
+			&:after {
+				content:'';
+				position:absolute;
+				top:3px;
+				width:8px;
+				height:8px;
+			}
+		}
+		.swiperPrev {
+			&:after {
+				left:0;
+				border-left:2px solid #9A958C;
+				border-bottom:2px solid #9A958C;
+				transform:rotate(45deg);
+			}
+		}
+		.swiperNext {
+			&:after {
+				right:0;
+				border-right:2px solid #9A958C;
+				border-bottom:2px solid #9A958C;
+				transform:rotate(-45deg);
+			}
+		}
+	}
+}
+
 /**************************** section .notice ****************************/
 section .notice {
-	margin-top:64px;
 	padding:32px 20px 40px;
 	> div {
 		display:flex;

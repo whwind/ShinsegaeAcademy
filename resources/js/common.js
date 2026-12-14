@@ -2,7 +2,7 @@
 // 메인 메뉴
 var navBtn = document.querySelectorAll('header .activeSub > li > a');
 var navSub = document.querySelectorAll('header .activeSub > li > div');
-if(document.querySelector('header .nav').scrollWidth == 1920){
+if(document.querySelector('header .nav').scrollWidth >= 1280){
 	navBtn.forEach(function(el, idx) {
 		el.addEventListener('mouseenter', function(e){
 			navSub.forEach(function(e,ix){

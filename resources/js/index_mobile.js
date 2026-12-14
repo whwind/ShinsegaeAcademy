@@ -23,20 +23,27 @@ var swiper = new Swiper('.swiper', {
 	},
 });
 
-// 스크롤 시 첫 화면에서 두 번째 화면으로 이동
-/*
-var scrollCheck = true;
-var vh = window.innerHeight;
-window.addEventListener('scroll', function(){
-	if(scrollCheck){
-		window.scrollTo({
-			top:vh,
-			behavior: 'smooth'
-		});
-		scrollCheck = false;
-	}
+var swiper2 = new Swiper('.moment', {
+	slidesPerView: 1,
+	spaceBetween: 0,
+	effect: 'fade',
+	fadeEffect: {
+		crossFade: true
+	},
+	loop: true,
+	autoplay: {
+		delay: 5000,
+		disableOnInteraction: false
+	},
+	pagination: {
+		el: '.swiper-pagination',
+		clickable: true,
+	},
+	navigation: {
+		nextEl: '.swiperNext',
+		prevEl: '.swiperPrev',
+	},
 });
-*/
 
 // 메인 메뉴
 var navBtn = document.querySelectorAll('header .activeSub > li > a');
