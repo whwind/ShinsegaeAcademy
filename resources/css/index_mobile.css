@@ -708,14 +708,15 @@ main {
 					font-weight:500;
 					line-height:17px;
 					button {
-						margin-right:8px;
-						padding-right:12px;
+						margin-right:4px;
+						padding-right:16px;
 						color:#A8843C;
 						font-size:14px;
 						font-weight:500;
+						line-height:17px;
 						text-decoration:underline;
 						text-underline-offset:3px;
-						background:url(../images/arrow-top03.png) no-repeat 100% 50%;
+						background:url(../images/mobile_arrow_bottom16y.svg) no-repeat 100% 50%;
 					}
 				}
 				div {
@@ -1297,30 +1298,12 @@ section .swiper {
 				position:relative;
 				display:inline-block;
 				margin-top:48px;
-				padding:0 20px;
+				padding:0 18px 0 20px;
 				color:#A38348;
 				font-size:12px;
 				font-weight:500;
-				&:before {
-					content:'';
-					position:absolute;
-					top:12px;
-					right:0;
-					width:15px;
-					height:1px;
-					background:#A38348;
-				}
-				&:after {
-					content:'';
-					position:absolute;
-					top:8px;
-					right:0;
-					width:8px;
-					height:8px;
-					border-right:1px solid #A38348;
-					border-bottom:1px solid #A38348;
-					transform:rotate(-45deg);
-				}
+				background:url(../images/arrow_right16.svg) no-repeat 100% 50%;
+				background-size:12px;
 			}
 		}
 	}
@@ -1355,28 +1338,12 @@ section .swiper {
 			width:24px;
 			height:24px;
 			text-indent:-9999em;
-			&:after {
-				content:'';
-				position:absolute;
-				top:8px;
-				left:50%;
-				width:6px;
-				height:6px;
-			}
 		}
 		.swiperPrev {
-			&:after {
-				border-left:2px solid #6A4F37;
-				border-bottom:2px solid #6A4F37;
-				transform:rotate(45deg);
-			}
+			background:url(../images/arrow_left16br.svg) no-repeat 50% 50%;
 		}
 		.swiperNext {
-			&:after {
-				border-right:2px solid #6A4F37;
-				border-bottom:2px solid #6A4F37;
-				transform:rotate(-45deg);
-			}
+			background:url(../images/arrow_right16br.svg) no-repeat 50% 50%;
 		}
 	}
 }
@@ -1458,29 +1425,12 @@ section .swiper {
 			width:14px;
 			height:14px;
 			text-indent:-9999em;
-			&:after {
-				content:'';
-				position:absolute;
-				top:3px;
-				width:8px;
-				height:8px;
-			}
 		}
 		.swiperPrev {
-			&:after {
-				left:0;
-				border-left:2px solid #9A958C;
-				border-bottom:2px solid #9A958C;
-				transform:rotate(45deg);
-			}
+			background:url(../images/arrow_left16g.svg) no-repeat 50% 50%;
 		}
 		.swiperNext {
-			&:after {
-				right:0;
-				border-right:2px solid #9A958C;
-				border-bottom:2px solid #9A958C;
-				transform:rotate(-45deg);
-			}
+			background:url(../images/arrow_right16g.svg) no-repeat 50% 50%;
 		}
 	}
 }
@@ -1505,26 +1455,8 @@ section .notice {
 			font-weight:500;
 			text-decoration:underline;
 			text-underline-offset:2px;
-			&:before {
-				content:'';
-				position:absolute;
-				top:12px;
-				right:0;
-				width:10px;
-				height:1px;
-				background:#A38348;
-			}
-			&:after {
-				content:'';
-				position:absolute;
-				top:9px;
-				right:0;
-				width:6px;
-				height:6px;
-				border-right:1px solid #A38348;
-				border-bottom:1px solid #A38348;
-				transform:rotate(-45deg);
-			}
+			background:url(../images/arrow_right16.svg) no-repeat 100% 50%;
+			background-size:12px;
 		}
 	}
 	ul {
