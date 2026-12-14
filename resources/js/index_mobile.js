@@ -45,6 +45,19 @@ var swiper2 = new Swiper('.moment', {
 	},
 });
 
+// 스크롤 시
+var widthChk = document.querySelector('header');
+var navFix = document.querySelector('.nav');
+window.addEventListener('scroll', function() {
+	var scrollTop = window.scrollY;
+	console.log(scrollTop);
+	if (scrollTop > 55) {
+		navFix.classList.add('on');
+	} else {
+		navFix.classList.remove('on');
+	}
+});
+
 // 메인 메뉴
 var navBtn = document.querySelectorAll('header .activeSub > li > a');
 var navSub = document.querySelectorAll('header .activeSub > li > div');

@@ -618,6 +618,7 @@ header {
 			top:0;
 			right:0;
 			z-index:11;
+			width:100%;
 			padding:16px 20px;
 			border-bottom:1px solid #ECECEC;
 			background:#fff;
