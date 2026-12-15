@@ -129,7 +129,7 @@ infoBtn.forEach(function(el) {
 			}
 		} else {
 			if(el.classList.contains('webHidden')){
-				el.innerText = '나의 수강현황 펼치기';
+				el.innerText = '나의 콘텐츠현황 보기';
 			} else {
 				el.innerText = '회원님의 강좌 정보를 확인하세요.';
 			}
