@@ -1414,7 +1414,7 @@ section .swiper {
 			justify-content:center;
 			align-items:center;
 			overflow:hidden;
-			height:4px;
+			height:2px;
 			border-radius:2px;
 			background:#BDBDBD;
 			span {
