@@ -1,21 +1,36 @@
 
 
 main {
-	width:1600px;
+	width:100%;
+	min-width:1280px;
+	max-width:1920px;
 	margin:0 auto;
 }
 
 .paymentCheck {
-	width:1600px;
 	margin:0 auto;
+	padding:0 60px;
+	transition:.5s;
+	@media (min-width:1600px) {
+		padding:0 120px;
+	}
 	> .flow {
 		display:flex;
-		justify-content:center;
+		justify-content:end;
 		align-items:center;
 		gap:0 56px;
 		position:absolute;
 		top:32px;
-		right:0;
+		left:50%;
+		transform:translateX(-50%);
+		width:100%;
+		min-width:1280px;
+		max-width:1920px;
+		padding:0 60px;
+		transition:.5s;
+		@media (min-width:1600px) {
+			padding:0 120px;
+		}
 		li {
 			display:flex;
 			align-items:center;
@@ -80,8 +95,10 @@ main {
 	> div {
 		display:flex;
 		justify-content:space-between;
+		gap:0 40px;
 		margin-top:67px;
 		.list {
+			flex:1;
 			.listTitle {
 				display:flex;
 				justify-content:space-between;
@@ -118,7 +135,6 @@ main {
 			> ul {
 				display:flex;
 				flex-direction:column;
-				width:1160px;
 				margin-top:18px;
 				border-top:2px solid #1C1A19;
 				> li {
@@ -419,9 +435,9 @@ main {
 						align-items:center;
 						gap:0 16px;
 						> div {
+							flex:1;
 							display:flex;
 							align-items:center;
-							width:572px;
 							height:144px;
 							padding-left:24px;
 							border:1px solid #DBDBDB;
@@ -544,7 +560,7 @@ main {
 					.cashSelect {
 						margin-top:16px;
 						padding-top:24px;
-						padding-left:149px;
+						padding-left:125px;
 						border-top:1px solid #ECECEC;
 						> div {
 							display:flex;
@@ -643,9 +659,13 @@ main {
 		}
 		.lastPrice {
 			align-self:self-start;
-			width:400px;
+			width:350px;
 			padding:40px 32px;
 			border:1px solid #DBDBDB;
+			transition:.5s;
+			@media (min-width:1600px) {
+				width:400px;
+			}
 			h6 {
 				font-size:20px;
 				font-weight:600;

@@ -556,7 +556,6 @@ body, a {
 	position:relative;
 	overflow:hidden;
 	width:100%;
-	min-width:1920px;
 	margin:0 auto;
 }
 
@@ -564,8 +563,6 @@ body, a {
 header {
 	position:relative;
 	width:100%;
-	min-width:1920px;
-	max-width:2560px;
 	margin:0 auto;
 	border-bottom:1px solid #F6F3EB;
 	&.hide {
@@ -584,7 +581,9 @@ header {
 		background:#353535;
 	}
 	> div {
-		width:1920px;
+		width:100%;
+		min-width:1280px;
+		max-width:1920px;
 		margin:0 auto;
 		.nav {
 			display:flex;
@@ -618,14 +617,17 @@ header {
 				}
 			}
 			nav {
-				width:710px;
 				margin:0 auto;
 				.navList {
 					> ul {
 						display:flex;
 						justify-content:space-between;
 						align-items:center;
-						gap:0 120px;
+						gap:0 60px;
+						transition:.5s;
+						@media (min-width:1600px) {
+							gap:0 120px;
+						}
 						> li {
 							> a {
 								display:block;
@@ -644,7 +646,7 @@ header {
 							}
 							> div {
 								position:fixed;
-								top:101px;
+								top:94px;
 								left:0;
 								z-index:2;
 								overflow:hidden;
@@ -722,22 +724,29 @@ header {
 							&:nth-child(1) {
 								> div {
 									div {
-										padding-right:500px;
+										padding-right:250px;
+										@media (min-width:1600px) {
+											padding-right:420px;
+										}
 									}
 								}
 							}
 							&:nth-child(3) {
 								> div {
 									div {
-										padding-left:370px;
+										padding-left:250px;
+										@media (min-width:1600px) {
+											padding-left:300px;
+										}
 									}
 								}
 							}
 							&:nth-child(4) {
 								> div {
 									div {
-										ul {
-											justify-content:end;
+										padding-left:520px;
+										@media (min-width:1600px) {
+											padding-left:700px;
 										}
 									}
 								}
@@ -767,13 +776,11 @@ header {
 							text-indent:-9999px;
 						}
 						&.login {
-							background:url(../images/header_my01.svg) no-repeat 50% 50%;
-							&:hover {
-								background:url(../images/header_my03.svg) no-repeat 50% 50%;
-							}
+							background:url(../images/mobile_icon_login.svg) no-repeat 50% 50%;
+						}
 						&.cart {
 							text-indent:0;
-							background:url(../images/header_cart01.svg) no-repeat 50% 50%;
+							background:url(../images/mobile_icon_cart01.svg) no-repeat 50% 50%;
 							&:before {
 								content:'';
 								position:absolute;
@@ -782,9 +789,6 @@ header {
 								width:1px;
 								height:16px;
 								background:#ECECEC;
-							}
-							&:hover {
-								background:url(../images/header_cart03.svg) no-repeat 50% 50%;
 							}
 							span {
 								position:absolute;
@@ -801,7 +805,7 @@ header {
 							}
 						}
 						&.logout {
-							background:url(../images/header_login01.svg) no-repeat 50% 50%;
+							background:url(../images/mobile_icon_logout.svg) no-repeat 50% 50%;
 							&:before {
 								content:'';
 								position:absolute;
@@ -810,9 +814,6 @@ header {
 								width:1px;
 								height:16px;
 								background:#ECECEC;
-							}
-							&:hover {
-								background:url(../images/header_login03.svg) no-repeat 50% 50%;
 							}
 						}
 					}
@@ -1291,8 +1292,15 @@ main {
 	display:flex;
 	justify-content:space-between;
 	align-items:center;
-	width:1600px;
+	width:100%;
+	min-width:1280px;
+	max-width:1920px;
 	margin:56px auto 0;
+	padding:0 60px;
+	transition:.5s;
+	@media (min-width:1600px) {
+		padding:0 120px;
+	}
 	&.fffbf2 {
 		background:#fffbf2;
 	}
@@ -1405,15 +1413,25 @@ main {
 footer {
 	background:#232323;
 	> div {
-		width:1600px;
+		width:100%;
+		min-width:1280px;
+		max-width:1920px;
 		padding:32px 0 48px;
 		margin:0 auto;
-		background:url(../images/footer_logo.png) no-repeat 0 32px;
+		background:url(../images/footer_logo.png) no-repeat 60px 32px;
+		transition:.5s;
+		@media (min-width:1600px) {
+			background-position:160px 32px;
+		}
 		.footMenu {
 			display:flex;
 			flex-direction:column;
 			gap:16px 0;
-			padding-left:420px;
+			padding-left:480px;
+			transition:.5s;
+			@media (min-width:1600px) {
+				padding-left:580px;
+			}
 			> ul {
 				display:flex;
 				flex-wrap:wrap;
@@ -1441,8 +1459,12 @@ footer {
 			flex-direction:column;
 			gap:8px 0;
 			margin-top:64px;
-			padding-top:24px;
+			padding:24px 0 0 60px;
 			border-top:1px solid rgba(202, 200, 199, 0.1);
+			transition:.5s;
+			@media (min-width:1600px) {
+				padding:24px 0 0 160px;
+			}
 			ul {
 				display:flex; 
 				gap:3px 24px;
@@ -1475,13 +1497,21 @@ footer {
 .floting {
 	position:fixed;
 	bottom:298px;
-	right:50%;
+	right:60px;
 	z-index:99;
 	display:flex;
 	flex-direction:column;
 	justify-content:flex-start;
 	align-items:flex-end;
-	transform:translateX(900px);
+	transition:.5s;
+	@media (max-width:1280px) {
+		right:50%;
+		transform:translateX(590px);
+	}
+	@media (min-width:1920px) {
+		right:50%;
+		transform:translateX(900px);
+	}
 	div {
 		display:flex;
 		flex-direction:column;
@@ -1839,16 +1869,14 @@ footer {
 	border-radius:16px;
 	background:#fff;
 	box-shadow:3px 3px 10px rgba(100, 100, 100, .1);
-	> div {
-		> button {
-			position:absolute;
-			top:24px;
-			right:24px;
-			width:24px;
-			height:24px;
-			text-indent:-9999em;
-			background:url(../images/icon_xmark.png) no-repeat 50% 50%;
-		}
+	> button {
+		position:absolute;
+		top:24px;
+		right:24px;
+		width:24px;
+		height:24px;
+		text-indent:-9999em;
+		background:url(../images/icon_xmark.png) no-repeat 50% 50%;
 	}
 	.popContents {
 		padding:24px 24px 32px;

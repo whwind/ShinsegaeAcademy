@@ -6,13 +6,19 @@
 		display:flex;
 		justify-content:space-between;
 		gap:0 40px;
-		width:1600px;
+		width:100%;
+		min-width:1280px;
+		max-width:1920px;
 		min-height:750px;
 		margin:0 auto;
-		padding-top:40px;
+		padding:40px 60px 0;
+		transition:.5s;
+		@media (min-width:1600px) {
+			padding:40px 120px 0;
+		}
 		.infoContent {
+			flex:1;
 			position:relative;
-			width:1312px;
 			.bagCheck {
 				display:flex;
 				justify-content:space-between;
@@ -82,10 +88,11 @@
 					border-left:4px solid #E3DAC8;
 					border-bottom:1px solid #E3DAC8;
 					.subject {
+						flex:1;
 						display:flex;
 						flex-direction:column;
-						width:782px;
 						margin-left:24px;
+						margin-right:40px;
 						> span {
 							display:flex;
 							align-items:center;
@@ -143,23 +150,28 @@
 						> div {
 							display:flex;
 							flex-wrap:wrap;
-							align-items:center;
+							align-items:start;
 							margin-top:17px;
 							padding-top:16px;
+							white-space:nowrap;
 							border-top:1px solid #ECECEC;
 							> strong {
 								color:#666;
 								font-size:14px;
 								font-weight:400;
+								line-height:48px;
 							}
 							div {
+								flex:1;
 								display:flex;
+								flex-wrap:wrap;
 								align-items:center;
 								margin-left:32px;
 								span {
 									color:#666;
 									font-size:14px;
 									font-weight:400;
+									line-height:48px;
 								}
 								strong {
 									position:relative;
@@ -167,18 +179,26 @@
 									color:#222;
 									font-size:18px;
 									font-weight:400;
+									line-height:48px;
 									&:first-of-type {
 										margin:0 40px 0 4px;
 										&:after {
 											content:'';
 											position:absolute;
-											top:3px;
+											top:16px;
 											right:-28px;
 											width:16px;
 											height:16px;
 											background:url(../images/icon_plus16.svg) no-repeat 50% 50%;
 										}
 									}
+								}
+								em {
+									margin-left:4px;
+									color:#222;
+									font-size:18px;
+									font-weight:400;
+									line-height:48px;
 								}
 								select {
 									margin-left:12px;
@@ -229,6 +249,7 @@
 						flex-direction:column;
 						align-items:end;
 						margin-left:auto;
+						white-space:nowrap;
 						strong {
 							color:#222;
 							font-size:20px;
@@ -241,6 +262,12 @@
 							font-size:12px;
 							font-weight:400;
 							line-height:19px;
+							text-align:right;
+							br {
+								@media (min-width:1600px) {
+									display:none;
+								}
+							}
 						}
 					}
 					.delete {
@@ -345,9 +372,13 @@
 		}
 		.lastPrice {
 			align-self:self-start;
-			width:400px;
+			width:350px;
 			padding:40px 32px;
 			border:1px solid #DBDBDB;
+			transition:.5s;
+			@media (min-width:1600px) {
+				width:400px;
+			}
 			h6 {
 				margin-bottom:24px;
 				font-size:20px;
@@ -416,6 +447,10 @@
 				font-size:14px;
 				font-weight:400;
 				line-height:17px;
+				letter-spacing:-1px;
+				@media (min-width:1600px) {
+					letter-spacing:0;
+				}
 				&.point {
 					color:#F22C2D;
 				}
