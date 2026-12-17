@@ -1,7 +1,7 @@
 
 /**************************** .myLearning ****************************/
 .myLearning {
-	padding:56px 0;
+	padding:56px 0 40px;
 	> div {
 		display:flex;
 		justify-content:space-between;
@@ -516,6 +516,7 @@
 									color:#666;
 									font-size:14px;
 									font-weight:400;
+									line-height:17px;
 									span {
 										position:relative;
 										margin-left:17px;
@@ -551,39 +552,60 @@
 						}
 						.btnWrap {
 							display:flex;
-							align-items:center;
-							gap:0 8px;
-							button {
-								min-width:87px;
-								height:44px;
-								font-size:15px;
-								font-weight:500;
-								line-height:42px;
-								text-align:center;
-								border:1px solid #DBDBDB;
-								border-radius:8px;
-								&.connect {
-									padding-right:36px;
-									color:#fff;
-									border-color:#6A4F37;
-									background:#6A4F37 url(../images/arrow_right16w.svg) no-repeat right 12px center;
+							flex-direction:column;
+							align-items:end;
+							gap:10px 0;
+							div {
+								display:flex;
+								justify-content:end;
+								align-items:center;
+								gap:0 8px;
+								button {
+									min-width:87px;
+									height:44px;
+									font-size:15px;
+									font-weight:500;
+									line-height:42px;
+									text-align:center;
+									border:1px solid #DBDBDB;
+									border-radius:8px;
+									&.connect {
+										padding:0 36px 0 16px;
+										color:#fff;
+										border-color:#6A4F37;
+										background:#6A4F37 url(../images/arrow_right16w.svg) no-repeat right 12px center;
+										&.disabled {
+											border-color:#DBDBDB;
+											background:#DBDBDB url(../images/arrow_right16w.svg) no-repeat right 12px center;
+											cursor:auto;
+										}
+									}
+									&.replay {
+										padding:0 16px;
+										color:#6A4F37;
+										border-color:#E3DAC8;
+									}
+									&.end {
+										color:#fff;
+										border-color:#DBDBDB;
+										background:#DBDBDB;
+									}
 								}
-								&.end {
-									color:#fff;
-									border-color:#DBDBDB;
-									background:#DBDBDB;
+								a {
+									position:relative;
+									width:44px;
+									height:44px;
+									text-indent:-9999em;
+									border:1px solid #E3DAC8;
+									border-radius:8px;
+									background:url(../images/icon_download14br.svg) no-repeat 50% 50%;
 								}
 							}
-							a {
-								position:relative;
-								margin-right:32px;
-								padding-left:22px;
-								color:#A38348;
-								font-size:16px;
-								font-weight:500;
-								text-decoration:underline;
-								text-underline-offset:2px;
-								background:url(../images/icon_download14y.svg) no-repeat 0 50%;
+							p {
+								color:#F22C2D;
+								font-size:12px;
+								font-weight:400;
+								line-height:12px;
 							}
 						}
 						&.salon {
@@ -630,6 +652,10 @@
 									}
 									&.end {
 										color:#fff;
+									}
+									&.replay {
+										color:#6A4F37 !important;
+										border-color:#E3DAC8;
 									}
 								}
 								a {
