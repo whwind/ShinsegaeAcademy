@@ -318,19 +318,19 @@
 								<a href="#">결제 내역<span>3</span></a>
 							</li>
 						</ul>
-						<fieldset class="paySearch">
-							<label>연도</label>
-							<select>
-								<option>2026년</option>
-							</select>
-							<label>시즌</label>
-							<select>
-								<option>가을</option>
-							</select>
-							<button type="submit">조회</button>
-						</fieldset>
 						<div class="payList">
-							<div class="listSelect">
+							<div class="paySearch">
+								<fieldset>
+									<label>연도</label>
+									<select>
+										<option>2026년</option>
+									</select>
+									<label>시즌</label>
+									<select>
+										<option>가을</option>
+									</select>
+									<button type="submit">조회</button>
+								</fieldset>
 								<div class="current">
 									<input type="radio" class="round" id="all" name="paySort" checked>
 									<label for="all">전체</label>
@@ -340,14 +340,20 @@
 									<label for="pay2">참여 중<strong>99</strong></label>
 									<input type="radio" class="round" id="pay3" name="paySort">
 									<label for="pay3">참여 완료<strong>99</strong></label>
+									<input type="radio" class="round" id="pay4" name="paySort">
+									<label for="pay4">취소<strong>99</strong></label>
 								</div>
 								<div class="resid">
-									<em>무료수강권</em>
-									<span>보유 2회</span>
-									<span>사용 0회</span>
-									<strong>잔여 2회</strong>
+									<h4 class="blind">결제 내역<strong>99</strong></h4>
+									<div>
+										<em>무료수강권</em>
+										<span>보유 <strong>2</strong>회</span>
+										<span>사용 <strong>0</strong>회</span>
+										<span class="point">잔여 <strong>2</strong>회</span>
+									</div>
 								</div>
 							</div>
+							<p class="noSearch">검색된 콘텐츠가 없습니다</p>
 							<div class="listTile">
 								<div>
 									<span><strong>2026.11.03</strong> (화)</span><em>인터넷 접수</em><span>본점</span>
@@ -401,11 +407,12 @@
 												<dd>참가비 240,000 + 재료비 60,000</dd>
 											</dl>
 											<div>
-												<button type="button">취소</button>
-												<button type="button">참여자 변경</button>
-												<button type="button">준비물 배송지</button>
-												<button type="button" class="down">다운로드</button>
-												<button type="button" class="cancel">콘텐츠 다시보기</button>
+												<div>
+													<button type="button">취소</button>
+													<button type="button">참여자 변경</button>
+													<button type="button">준비물 배송지</button>
+												</div>
+												<a href="#">다운로드</a>
 												<button type="button" class="connect">콘텐츠 접속</button>
 											</div>
 										</div>
@@ -443,11 +450,59 @@
 												<dd>참가비 150,000 · 2인 기준</dd>
 											</dl>
 											<div>
-												<button type="button">취소</button>
+												<button type="button" class="cancel webHidden">취소</button>
 												<button type="button">참여자 변경</button>
 												<button type="button">준비물 배송지</button>
 											</div>
 											<p>*방문 접수는 취소를 위해 데스크 방문 부탁드립니다.</p>
+										</div>
+									</li>
+									<li class="salon">
+										<input type="checkbox" class="default" disabled>
+										<div class="subject">
+											<div><em class="salon">살롱</em><span>참여중</span></div>
+											<dl>
+												<dt>초급 스페인어, 살아있는 회화 12주</dt>
+												<dd><span>10.16 − 11.27</span><span>8회</span><span>목 19:00 − 20:30</span><span>정승현</span></dd>
+												<dd>동반<em>본인 외 1인</em></dd>
+											</dl>
+										</div>
+										<div class="btnWrap">
+											<dl>
+												<dt>999,000원</dt>
+												<dd>참가비 150,000 · 2인 기준</dd>
+											</dl>
+											<div>
+												<div>
+													<button type="button" class="cancel webHidden">취소</button>
+													<button type="button">참여자 변경</button>
+													<button type="button">준비물 배송지</button>
+													</div>
+												<a href="#">다운로드</a>
+												<button type="button" class="connect disabled">콘텐츠 접속</button>
+											</div>
+											<p>*방문 접수는 취소를 위해 데스크 방문 부탁드립니다.<br>*온라인 콘텐츠는 시작 20분 전부터 입장 가능합니다.</p>
+										</div>
+									</li>
+									<li class="disabled">
+										<input type="checkbox" class="default" disabled>
+										<div class="subject">
+											<div><em>아카데미</em><em class="online">Online</em><span>참여 완료</span></div>
+											<dl>
+												<dt>초급 스페인어, 살아있는 회화 12주</dt>
+												<dd><span>10.16 − 11.27</span><span>8회</span><span>목 19:00 − 20:30</span><span>정승현</span></dd>
+												<dd>동반<em>본인 외 1인</em></dd>
+											</dl>
+										</div>
+										<div class="btnWrap">
+											<dl>
+												<dt>999,000원</dt>
+												<dd>참가비 150,000 · 2인 기준</dd>
+											</dl>
+											<div>
+												<a href="#">다운로드</a>
+												<button type="button" class="replay">콘텐츠 다시보기</button>
+											</div>
 										</div>
 									</li>
 								</ul>
@@ -558,6 +613,7 @@
 							</div>
 						</div>
 						<div class="pageBtn">
+							<button type="button">선택한 콘텐츠 취소<span>(99)</span></button>
 							<button type="button" disabled>선택한 콘텐츠 취소</button>
 						</div>
 					</div>
@@ -619,17 +675,17 @@
 
 	<div class="popup style01" style="width:488px; top:100px; left:100px; display:none;">
 		<div class="popContents">
-			<h5>수강 취소</h5>
+			<h5>취소</h5>
 			<dl>
 				<dt>선택하신 강좌를 취소하시겠습니까?<br>수강취소 버튼을 누르시면 취소화면으로 이동합니다.</dt>
 				<dd>결제 취소는 결제수단에 따라 다소 차이가 있으며,<br>최종 결제승인취소는 10일 경과 후 확인이 가능합니다.</dd>
 			</dl>
+			<div class="btnWrap line">
+				<button type="button" class="cancel">취소</button>
+				<button type="button">확인</button>
+			</div>
+			<button type="button">닫기</button>
 		</div>
-		<div class="btnWrap line">
-			<button type="button" class="cancel">취소</button>
-			<button type="button">확인</button>
-		</div>
-		<button type="button">닫기</button>
 	</div>
 
 	<div class="popup style01" style="width:488px; top:500px; left:100px; display:none;">
@@ -674,12 +730,12 @@
 					</tbody>
 				</table>
 			</div>
+			<div class="btnWrap line">
+				<button type="button" class="cancel">취소</button>
+				<button type="button">확인</button>
+			</div>
+			<button type="button">닫기</button>
 		</div>
-		<div class="btnWrap line">
-			<button type="button" class="cancel">취소</button>
-			<button type="button">확인</button>
-		</div>
-		<button type="button">닫기</button>
 	</div>
 
 	<div class="popup style01" style="width:400px; top:100px; left:600px; display:none;">

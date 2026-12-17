@@ -572,6 +572,10 @@
 										color:#6A4F37;
 										border-color:#E3DAC8;
 									}
+									&.cancel {
+										color:#BDBDBD;
+										border-color:#DBDBDB;
+									}
 									&.end {
 										color:#fff;
 										border-color:#DBDBDB;
