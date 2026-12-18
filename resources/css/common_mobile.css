@@ -110,6 +110,10 @@ select {
 	border:1px solid #dbdbdb;
 	background-color:#fff;
 	cursor:pointer;
+	&:disabled {
+		background-color:#ECECEC;
+		cursor:auto;
+	}
 
 	@supports (appearance: base-select) {
 		background-image:none;
@@ -180,7 +184,7 @@ input[type=checkbox].default {
 	border-radius:3px;
 	transition:.5s;
 	+ label {
-		padding-left:8px;
+		padding-left:5px;
 		font-size:15px;
 		font-weight:400;
 		line-height:18px;
@@ -368,6 +372,34 @@ input[type=text] {
 	}
 	&:focus {
 		border:1px solid #F22C2D;
+	}
+	&:disabled {
+		border:#DBDBDB;
+		background:#ECECEC;
+		cursor:auto;
+	}
+}
+
+textarea {
+	outline:none;
+	padding:0 16px;
+	font-size:14px;
+	line-height:46px;
+	border:1px solid #dbdbdb;
+	background-color:#fff;
+	border-radius:8px;
+	&::placeholder {
+		font-size:14px;
+		color:#BDBDBD;
+		font-weight:400;
+	}
+	&:focus {
+		border:1px solid #F22C2D;
+	}
+	&:disabled {
+		border:#DBDBDB;
+		background:#ECECEC;
+		cursor:auto;
 	}
 }
 
