@@ -2022,6 +2022,9 @@ footer {
 			gap:8px 0;
 			padding-top:16px;
 			background:#F8F7F5;
+			&.noBg {
+				background:none;
+			}
 			dl {
 				display:flex;
 				align-items:center;

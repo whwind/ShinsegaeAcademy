@@ -1,0 +1,139 @@
+
+.location {
+	position:fixed;
+	top:16px;
+	left:20px;
+	z-index:11;
+	display:block !important;
+	h2 {
+		font-size:16px;
+		font-weight:600;
+		line-height:23px;
+	}
+	ul {
+		display:none;
+	}
+}
+
+/**************************** .myLearning ****************************/
+.myLearning {
+	display:none;
+}
+
+/**************************** .maInfo ****************************/
+.maInfo {
+	margin-top:64px;
+	> div {
+		nav {
+			display:none;
+		}
+		.infoContent {
+			position:relative;
+			padding:0 20px 80px;
+			> a {
+				padding-left:28px;
+				font-size:18px;
+				font-weight:600;
+				line-height:66px;
+				background:url(../images/mobile_arrow_left24br.svg) no-repeat 0 50%;
+			}
+			.collectionTop {
+				display:flex;
+				justify-content:space-between;
+				align-items:center;
+				margin-top:16px;
+				button {
+					height:40px;
+					padding:0 16px;
+					font-size:14px;
+					font-weight:500;
+					line-height:38px;
+					border:1px solid #DBDBDB;
+					border-radius:8px;
+					&.delete {
+						padding:0 16px 0 42px;
+						background:url(../images/icon_delete.png) no-repeat 16px 50%;
+					}
+					&.add {
+						color:#fff;
+						padding:0 16px 0 34px;
+						background:#6A4F37 url(../images/icon_plus16w.svg) no-repeat 12px 50%;
+					}
+					&:disabled {
+						color:#BDBDBD;
+					}
+				}
+			}
+			.chilList {
+				margin-top:16px;
+				table {
+					border-top:2px solid #222;
+					.center {
+						padding:0;
+						text-align:center;
+					}
+					thead {
+						tr {
+							th {
+								height:36px;
+								padding:0;
+								font-size:12px;
+								font-weight:400;
+								border:0;
+								background:#F8F7F5;
+							}
+						}
+					}
+					tbody {
+						tr {
+							td {
+								padding:0;
+								font-size:14px;
+								font-weight:400;
+								border-bottom:1px solid #E6E6E6;
+								input {
+									vertical-align:middle;
+								}
+								button {
+									width:56px;
+									height:40px;
+									font-size:14px;
+									font-weight:400;
+									line-height:38px;
+									border:1px solid #DBDBDB;
+									border-radius:8px;
+									background:#fff;
+								}
+								&.nodata {
+									p {
+										display:flex;
+										flex-direction:column;
+										justify-content:center;
+										align-items:center;
+										gap:16px;
+										height:179px;
+										color:#999;
+										font-size:12px;
+										font-weight:400;
+										&:before {
+											content:'';
+											width:60px;
+											height:60px;
+											background:url(../images/icon_no_search80g.svg) no-repeat 50% 50%;
+											background-size:60px;
+										}
+									}
+								}
+							}
+							&:nth-child(even) {
+								td {
+									background:#FFFBF2;
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}
