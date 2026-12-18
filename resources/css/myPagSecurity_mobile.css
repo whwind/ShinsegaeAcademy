@@ -1,0 +1,111 @@
+
+.location {
+	position:fixed;
+	top:16px;
+	left:20px;
+	z-index:11;
+	display:block !important;
+	h2 {
+		font-size:16px;
+		font-weight:600;
+		line-height:23px;
+	}
+	ul {
+		display:none;
+	}
+}
+
+/**************************** .myLearning ****************************/
+.myLearning {
+	display:none;
+}
+
+/**************************** .maInfo ****************************/
+.maInfo {
+	margin-top:57px;
+	> div {
+		nav {
+			display:none;
+		}
+		.infoContent {
+			flex:1;
+			position:relative;
+			padding:0 20px 64px;
+			> a {
+				padding-left:28px;
+				font-size:18px;
+				font-weight:600;
+				line-height:66px;
+				background:url(../images/mobile_arrow_left24br.svg) no-repeat 0 50%;
+			}
+			.security {
+				margin-top:24px;
+				> div {
+					position:relative;
+					div {
+						h5 {
+							font-size:18px;
+							font-weight:600;
+							line-height:26px;
+						}
+						p {
+							margin-top:16px;
+							color:#666;
+							font-size:14px;
+							font-weight:400;
+							line-height:17px;
+						}
+					}
+					input[type=checkbox].slide {
+						position:absolute;
+						z-index:-1;
+						visibility:hidden;
+						+ label {
+							position:absolute;
+							top:0;
+							right:0;
+							width:45px;
+							height:26px;
+							text-indent:-9999em;
+							border-radius:13px;
+							background:#999;
+							transition:.5s;
+							&:before {
+								content:'사용안함';
+								position:absolute;
+								top:0;
+								right:53px;
+								line-height:26px;
+								text-indent:0;
+								white-space:nowrap;
+							}
+							&:after {
+								content:'';
+								position:absolute;
+								top:2px;
+								right:21px;
+								width:22px;
+								height:22px;
+								border-radius:14px;
+								background:#fff;
+								transition:.5s ease-out;
+							}
+						}
+						&:checked + label {
+							background:#F22C2D;
+							&:before {
+								content:'사용중';
+							}
+							&:after {
+								right:2px;
+							}
+						}
+					}
+				}
+			}
+			.guide {
+				padding:0;
+			}
+		}
+	}
+}
