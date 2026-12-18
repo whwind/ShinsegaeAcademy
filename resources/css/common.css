@@ -1954,6 +1954,34 @@ footer {
 					margin-top:0;
 				}
 			}
+			&.type02 {
+				padding:0;
+				background:none;
+				ul {
+					background:#F8F7F5;
+					padding:16px 24px 8px;
+				}
+				> p {
+					margin-top:0;
+					padding:0 24px;
+					color:#666;
+					font-size:12px;
+					line-height:17px;
+					font-weight:600;
+					background:#F8F7F5;
+				}
+				.radioWrap {
+					margin-top:0;
+					padding-top:24px;
+					border-bottom:0;
+					background:#F8F7F5;
+				}
+				.children {
+					margin-top:16px;
+					padding:0 24px;
+					background:none;
+				}
+			}
 			h5 {
 				color:#6A4F37;
 				font-size:16px;
