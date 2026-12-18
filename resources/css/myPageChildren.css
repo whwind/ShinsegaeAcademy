@@ -379,8 +379,8 @@
 			}
 		}
 		.infoContent {
+			flex:1;
 			position:relative;
-			width:1312px;
 			.collectionTop {
 				display:flex;
 				justify-content:space-between;
