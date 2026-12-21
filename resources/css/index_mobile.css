@@ -1266,6 +1266,7 @@ section .swiper {
 		display:flex;
 		position:relative;
 		z-index: 1;
+		overflow:hidden;
 		width:100vw;
 		.swiper-slide {
 			flex-shrink:0;

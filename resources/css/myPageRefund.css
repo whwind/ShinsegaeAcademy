@@ -463,9 +463,16 @@
 								flex:1;
 								display:flex;
 								flex-direction:column;
+								> p {
+									color:#666;
+									font-size:14px;
+									font-weight:400;
+									line-height:17px;
+								}
 								> span {
 									display:flex;
 									align-items:center;
+									margin-top:8px;
 									color:#BDBDBD;
 									font-size:14px;
 									font-weight:500;
@@ -1167,6 +1174,11 @@
 						}
 						&.total {
 							border-top:1px solid #DBDBDB;
+							dt {
+								color:#222;
+								font-size:18px;
+								font-weight:600;
+							}
 							dd {
 								font-size:24px;
 								font-weight:600;
