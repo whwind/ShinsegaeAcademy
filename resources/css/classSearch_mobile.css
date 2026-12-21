@@ -42,6 +42,9 @@
 				font-weight:500;
 				white-space:nowrap;
 			}
+			p, span {
+				display:none;
+			}
 			&.grid01 {
 				grid-area:grid01;
 				h6 {
@@ -115,6 +118,12 @@
 				width:100%;
 				height:100%;
 				object-fit:cover;
+			}
+			&.on {
+				img {
+					opacity:0.6;
+					transform:scale(1.08);
+				}
 			}
 		}
 	}

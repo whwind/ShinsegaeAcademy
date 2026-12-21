@@ -585,7 +585,12 @@
 								border-radius:8px;
 								&.appli {
 									color:#fff;
+									border:1px solid #6A4F37;
 									background:#6A4F37;
+									&:hover {
+										border:1px solid #F22C2D;
+										background:#F22C2D;
+									}
 								}
 								&.connect {
 									padding-right:36px;
@@ -662,7 +667,7 @@
 										background:#6A4F37 url(../images/arrow_right16w.svg) no-repeat right 12px center;
 									}
 									&.end {
-										color:#fff;
+										color:#fff !important;
 									}
 								}
 								a {

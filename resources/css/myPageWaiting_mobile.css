@@ -84,7 +84,6 @@
 				background:url(../images/icon_delete16g.svg) no-repeat 12px 50%;
 				background-size:14px;
 			}
-			}
 			.lectureList {
 				margin-top:27px;
 				padding:0 20px;
@@ -309,7 +308,7 @@
 							border-left-color:#222;
 							.subject {
 								> div {
-									em {
+									em.salon {
 										color:#fff;
 										background:#222;
 									}
@@ -348,7 +347,7 @@
 										background:#6A4F37 url(../images/arrow_right16w.svg) no-repeat right 12px center;
 									}
 									&.end {
-										color:#fff;
+										color:#fff !important;
 									}
 								}
 								a {
@@ -359,7 +358,7 @@
 					}
 				}
 			}
-			> .pointText {
+			.pointText {
 				width:calc(100% - 40px);
 				margin:24px auto 0;
 				padding:16px;
