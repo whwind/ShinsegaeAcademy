@@ -1341,10 +1341,10 @@ section .swiper {
 			overflow:hidden;
 			height:4px;
 			border-radius:2px;
+			background:#BDBDBD;
 			span {
 				width:80px;
 				height:4px;
-				background:#BDBDBD;
 				cursor:pointer;
 				&.swiper-pagination-bullet-active {
 					background:#F22C2D;

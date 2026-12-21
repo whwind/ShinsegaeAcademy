@@ -717,6 +717,9 @@ main {
 						text-decoration:underline;
 						text-underline-offset:3px;
 						background:url(../images/mobile_arrow_bottom16y.svg) no-repeat 100% 50%;
+						&.on {
+							background:url(../images/mobile_arrow_top01.svg) no-repeat 100% 50%;
+						}
 					}
 				}
 				div {
