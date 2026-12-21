@@ -26,11 +26,39 @@
 				font-size:24px;
 				font-weight:500;
 			}
+			p {
+				position:absolute;
+				z-index:2;
+				color:#D1C1A4;
+				font-size:14px;
+				font-weight:500;
+				opacity:0;
+				transition:.5s;
+			}
+			span {
+				position:absolute;
+				z-index:2;
+				padding-right:18px;
+				color:#E3DAC8;
+				font-size:12px;
+				font-weight:500;
+				background:url(../images/arrow_right16.svg) no-repeat 100% 50%;
+				opacity:0;
+				transition:.5s;
+			}
 			&.grid01 {
 				grid-area:grid01;
 				h6 {
-					top:327px;
-					left:162px;
+					top:328px;
+					right:72px;
+				}
+				p {
+					top:358px;
+					right:72px;
+				}
+				span {
+					bottom:26px;
+					right:24px;
 				}
 			}
 			&.grid02 {
@@ -39,19 +67,43 @@
 					top:24px;
 					left:24px;
 				}
+				p {
+					top:54px;
+					left:24px;
+				}
+				span {
+					bottom:26px;
+					right:24px;
+				}
 			}
 			&.grid03 {
 				grid-area:grid03;
 				h6 {
 					top:24px;
-					left:247px;
+					right:24px;
+				}
+				p {
+					top:54px;
+					right:24px;
+				}
+				span {
+					bottom:26px;
+					right:24px;
 				}
 			}
 			&.grid04 {
 				grid-area:grid04;
 				h6 {
 					top:24px;
-					left:323px;
+					right:24px;
+				}
+				p {
+					top:54px;
+					right:24px;
+				}
+				span {
+					bottom:26px;
+					right:24px;
 				}
 			}
 			&.grid05 {
@@ -60,12 +112,28 @@
 					top:24px;
 					left:24px;
 				}
+				p {
+					top:54px;
+					left:24px;
+				}
+				span {
+					bottom:26px;
+					right:24px;
+				}
 			}
 			&.grid06 {
 				grid-area:grid06;
 				h6 {
 					top:24px;
 					left:24px;
+				}
+				p {
+					top:54px;
+					left:24px;
+				}
+				span {
+					bottom:26px;
+					right:24px;
 				}
 			}
 			&.grid07 {
@@ -74,6 +142,14 @@
 					top:62px;
 					left:24px;
 				}
+				p {
+					top:92px;
+					left:24px;
+				}
+				span {
+					bottom:26px;
+					right:24px;
+				}
 			}
 			&.grid08 {
 				grid-area:grid08;
@@ -81,12 +157,28 @@
 					top:24px;
 					left:24px;
 				}
+				p {
+					top:54px;
+					left:24px;
+				}
+				span {
+					bottom:26px;
+					right:24px;
+				}
 			}
 			&.grid09 {
 				grid-area:grid09;
 				h6 {
 					top:24px;
 					left:24px;
+				}
+				p {
+					top:54px;
+					left:24px;
+				}
+				span {
+					bottom:26px;
+					right:24px;
 				}
 			}
 			img {
@@ -96,14 +188,13 @@
 				height:100%;
 				object-fit:cover;
 				transition:0.5s ease-in-out;
-				opacity:0.6;
 			}
 			&:hover {
 				img {
 					opacity:0.6;
-					transform:scale(1.1);
+					transform:scale(1.08);
 				}
-				p, a {
+				p, span {
 					opacity:1;
 				}
 			}

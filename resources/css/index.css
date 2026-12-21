@@ -1203,26 +1203,9 @@ section .swiper {
 				padding-right:20px;
 				font-size:18px;
 				color:#A38348;
-				&:before {
-					content:'';
-					position:absolute;
-					top:12px;
-					right:0;
-					width:15px;
-					height:1px;
-					background:#A38348;
-				}
-				&:after {
-					content:'';
-					position:absolute;
-					top:8px;
-					right:0;
-					width:8px;
-					height:8px;
-					border-right:1px solid #A38348;
-					border-bottom:1px solid #A38348;
-					transform:rotate(-45deg);
-				}
+				text-decoration:underline;
+				text-underline-offset:2px;
+				background:url(../images/arrow_right16.svg) no-repeat 100% 50%;
 			}
 		}
 	}
