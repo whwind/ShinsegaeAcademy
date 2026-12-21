@@ -1312,6 +1312,8 @@ section .swiper {
 				color:#A38348;
 				font-size:12px;
 				font-weight:500;
+				text-decoration:underline;
+				text-underline-offset:2px;
 				background:url(../images/arrow_right16.svg) no-repeat 100% 50%;
 				background-size:12px;
 			}

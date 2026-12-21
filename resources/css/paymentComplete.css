@@ -1,12 +1,18 @@
 
 main {
-	width:1600px;
+	width:100%;
+	min-width:1280px;
+	max-width:1920px;
 	margin:0 auto;
 }
 
 .paymentCheck {
-	width:1600px;
 	margin:0 auto;
+	padding:0 60px;
+	transition:.5s;
+	@media (min-width:1600px) {
+		padding:0 120px;
+	}
 	> .flow {
 		display:flex;
 		justify-content:center;
@@ -432,7 +438,7 @@ main {
 					background:#fff;
 					&.active {
 						color:#fff;
-						border:1px solid #6A4F37;
+						border:1px solid #222;
 						background:#222;
 					}
 				}
