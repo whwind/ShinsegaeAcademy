@@ -66,6 +66,7 @@ main {
 				color:#A38348;
 				font-weight:600;
 				span {
+					color:#fff;
 					border:1px solid #6E4A2F;
 					background:#6E4A2F;
 				}
@@ -419,7 +420,6 @@ main {
 				width:400px;
 			}
 			h6 {
-				margin-bottom:24px;
 				font-size:20px;
 				font-weight:600;
 				line-height:28px;
@@ -449,7 +449,7 @@ main {
 					font-weight:600;
 				}
 				&:first-of-type {
-					margin-top:12px;
+					margin-top:28px;
 				}
 				&.total {
 					height:61px;

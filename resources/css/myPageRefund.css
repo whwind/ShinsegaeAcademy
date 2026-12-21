@@ -1184,6 +1184,9 @@
 								font-weight:600;
 							}
 						}
+						&:first-of-type {
+							margin-top:28px;
+						}
 					}
 					button {
 						width:100%;

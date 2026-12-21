@@ -692,25 +692,12 @@ main {
 					> button {
 						position:relative;
 						display:block;
-						padding-right:16px;
+						padding-right:22px;
 						font-size:15px;
 						color:#A8843C;
-						&:after {
-							content:'';
-							position:absolute;
-							top:45%;
-							right:0;
-							display:block;
-							width:7px;
-							height:7px;
-							border-left:1px solid #A8843C;
-							border-bottom:1px solid #A8843C;
-							transform:translateY(-50%) rotate(-45deg);
-						}
+						background:url(../images/arrow_bottom16y.svg) no-repeat 100% 50%;
 						&.on {
-							&:after {
-								transform:translateY(0%) rotate(-225deg);
-							}
+							background:url(../images/arrow_top16y.svg) no-repeat 100% 50%;
 						}
 					}
 					ul {
