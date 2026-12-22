@@ -3,11 +3,18 @@
 /**************************** section .explore ****************************/
 .explore {
 	position:relative;
-	width:1600px;
+	width:100%;
+	min-width:1280px;
+	max-width:1920px;
 	margin:56px auto 0;
+	padding:0 60px;
+	transition:.5s;
+	@media (min-width:1600px) {
+		padding:0 120px;
+	}
 	.thumbnail {
 		display:grid;
-		grid-template-columns:289px 256px 172px 397px 142px 331px;
+		grid-template-columns:15% 15% 10% 30% 10% 20%;
 		grid-template-rows:214px 152px 214px;
 		gap:2px;
 		grid-template-areas:
@@ -247,8 +254,15 @@
 	justify-content:space-between;
 	gap:0 40px;
 	position:relative;
-	width:1600px;
+	width:100%;
+	min-width:1280px;
+	max-width:1920px;
 	margin:40px auto 0;
+	padding:0 60px;
+	transition:.5s;
+	@media (min-width:1600px) {
+		padding:0 120px;
+	}
 	.search {
 		overflow:hidden;
 		width:400px;
@@ -293,6 +307,8 @@
 						font-size:14px;
 						font-weight:500;
 						line-height:17px;
+						text-decoration:underline;
+						text-underline-offset:2px;
 						&:before {
 							content:'';
 							position:absolute;
@@ -474,6 +490,7 @@
 			.fillterOpen {
 				width:135px;
 				height:50px;
+				margin-right:16px;
 				padding-left:44px;
 				font-size:14px;
 				font-weight:500;
@@ -486,11 +503,13 @@
 					color:#F22C2D;
 					font-weight:700;
 				}
+				&.on {
+					display:none;
+				}
 			}
 			input[type=text] {
 				flex:1;
 				height:50px;
-				margin-left:16px;
 				line-height:48px;
 			}
 			.searchBtn {
@@ -524,7 +543,8 @@
 				li {
 					display:flex;
 					flex-direction:column;
-					width:376px;
+					flex-shrink:0;
+					width:calc((100% - 32px) / 3);
 					height:594px;
 					transition:.5s;
 					figure {
@@ -539,11 +559,11 @@
 						}
 						&:hover {
 							img {
-								transform:scale(1.1);
+								transform:scale(1.08);
 							}
 						}
 					}
-					strong {
+					> strong {
 						margin-top:16px;
 						color:#F22C2D;
 						font-size:12px;
@@ -602,6 +622,7 @@
 						padding:16px 0;
 						border-top:1px solid #ECECEC;
 						strong {
+							margin-top:0;
 							color:#222;
 							font-size:20px;
 							font-weight:600;
@@ -622,13 +643,13 @@
 							}
 						}
 						a {
-							width:80px;
+							width:88px;
 							height:44px;
-							padding:0 26px;
 							color:#fff;
 							font-size:15px;
 							font-weight:500;
 							line-height:44px;
+							text-align:center;
 							background:#6A4F37;
 							border-radius:8px;
 							transition:.5s;
@@ -754,7 +775,6 @@
 					font-weight:400;
 					line-height:39px;
 					background:#F7F1E6 url(../images/icon_close16s.svg) no-repeat right 10px center;
-					border:1px solid #EEE6D8;
 				}
 				a {
 					margin-left:16px;
@@ -814,7 +834,7 @@
 							font-weight:600;
 							line-height:26px;
 						}
-						dd{
+						dd {
 							display:flex;
 							align-items:center;
 							gap:0 17px;
@@ -1005,6 +1025,9 @@
 							height:23px;
 							background:url(../images/icon_download03.svg) no-repeat 0 50%;
 						}
+						&:hover {
+							color:#F22C2D;
+						}
 					}
 					button {
 						width:126px;
@@ -1021,6 +1044,11 @@
 							color:#fff;
 							border-color:#6A4F37;
 							background:#6A4F37 url(../images/arrow_right16w.svg) no-repeat right 12px center;
+						}
+						&:hover {
+							color:#fff;
+							border-color:#F22C2D;
+							background-color:#F22C2D;
 						}
 					}
 				}
