@@ -325,6 +325,10 @@
 									em {
 										color:#fff;
 										background:#DBDBDB;
+										&.salon {
+											color:#fff;
+											background:#DBDBDB;
+										}
 										&.cancel {
 											color:#BDBDBD;
 											background:#ECECEC;

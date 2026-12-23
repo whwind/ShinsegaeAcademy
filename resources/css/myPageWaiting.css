@@ -606,6 +606,11 @@
 								&.cancel {
 									color:#6A4F37;
 									border-color:#E3DAC8;
+									&:hover {
+										color:#fff;
+										border:1px solid #F22C2D;
+										background:#F22C2D;
+									}
 								}
 							}
 							a {

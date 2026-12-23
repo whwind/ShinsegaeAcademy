@@ -77,20 +77,6 @@ main {
 					display:none;
 				}
 			}
-			&:nth-child(2) {
-				&.complete {
-					&:before {
-						background:#A38348;
-					}
-				}
-			}
-			&:nth-child(3) {
-				&.complete {
-					&:before {
-						background:#A38348;
-					}
-				}
-			}
 		}
 	}
 	> div {
@@ -561,6 +547,7 @@ main {
 					.cashSelect {
 						margin-top:16px;
 						padding-top:24px;
+						padding-left:24px;
 						border-top:1px solid #ECECEC;
 						transition:.5s;
 						@media (min-width:1725px) {
@@ -660,25 +647,13 @@ main {
 					}
 					> dd {
 						display:flex;
-						flex-wrap:wrap;
 						align-items:center;
 						gap:8px;
 						width:calc(100% - 94px);
-						@media (min-width:1600px) {
-							flex-wrap:nowrap;
-						}
 						> div {
 							display:flex;
 							align-items:center;
 							gap:8px;
-							&:first-child {
-								width:100%;
-							}
-							@media (min-width:1600px) {
-								&:first-child {
-									width:auto;
-								}
-							}
 							select {
 								min-width:158px;
 							}
@@ -759,7 +734,7 @@ main {
 					}
 				}
 				&:first-of-type {
-					margin-top:28px;
+					margin-top:12px;
 				}
 			}
 			button {

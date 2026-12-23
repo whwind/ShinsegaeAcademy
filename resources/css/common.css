@@ -2435,6 +2435,7 @@ footer {
 				text-align:center;
 			}
 			.vipInfo {
+				margin-top:16px;
 				padding:16px;
 				border-radius:8px;
 				background:#F8F7F5;

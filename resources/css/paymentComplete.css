@@ -76,20 +76,6 @@ main {
 					display:none;
 				}
 			}
-			&:nth-child(2) {
-				&.complete {
-					&:before {
-						background:#A38348;
-					}
-				}
-			}
-			&:nth-child(3) {
-				&.complete {
-					&:before {
-						background:#A38348;
-					}
-				}
-			}
 		}
 	}
 	> div {
