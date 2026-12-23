@@ -421,8 +421,8 @@
 						<button type="button" class="searchBtn">검색</button>
 					</fieldset>
 					<div class="thumList">
-						<ul>
-							<li>
+						<ul class="swiper-wrapper">
+							<li class="swiper-slide">
 								<figure><img src="../resources/images/sampl_search.png" alt="강좌 이미지" /></figure>
 								<strong>Cooking & Tasting</strong>
 								<dl>
@@ -435,7 +435,7 @@
 									<a href="#">신청</a>
 								</div>
 							</li>
-							<li>
+							<li class="swiper-slide">
 								<figure><img src="../resources/images/sampl_search.png" alt="강좌 이미지" /></figure>
 								<strong>Cooking & Tasting</strong>
 								<dl>
@@ -448,7 +448,7 @@
 									<a href="#">신청</a>
 								</div>
 							</li>
-							<li>
+							<li class="swiper-slide">
 								<figure><img src="../resources/images/sampl_search.png" alt="강좌 이미지" /></figure>
 								<strong>Cooking & Tasting</strong>
 								<dl>
@@ -461,7 +461,7 @@
 									<a href="#">신청</a>
 								</div>
 							</li>
-							<li>
+							<li class="swiper-slide">
 								<figure><img src="../resources/images/sampl_search.png" alt="강좌 이미지" /></figure>
 								<strong>Cooking & Tasting</strong>
 								<dl>
@@ -576,6 +576,7 @@
 							</div>
 							<div class="price">
 								<strong>87,000원</strong>
+								<span>정원마감, 대기가능</span>
 							</div>
 							<div class="choice">
 								<button>담기</button>
@@ -591,13 +592,36 @@
 								<strong>Online</strong>
 								<dl>
 									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
-									<dd><span>abcde(******)</span><span>10:30 − 12:00</span><span class="webHidden">11.12 − 11.19</span><span>12회</span><span>김하늘</span></dd>
+									<dd><span class="id">abcde(******)</span><span>10:30 − 12:00</span><span class="webHidden">11.12 − 11.19</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 							</div>
-							<div class="online">
-								<a href="#">자료 다운로드</a>
-								<button type="button"><span class="webHidden">콘텐츠</span> 다시보기</button>
-								<button type="button" class="connect">강의 접속</button>
+							<div class="price">
+								<strong>87,000원</strong>
+								<span>정원마감, 대기가능</span>
+							</div>
+							<div class="choice">
+								<button>담기</button>
+								<a href="#">신청</a>
+							</div>
+						</li>
+						<li>
+							<dl>
+								<dt>10.12</dt>
+								<dd>목요일</dd>
+							</dl>
+							<div class="lecture">
+								<strong>Online</strong>
+								<dl>
+									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
+									<dd><span class="id">abcde(******)</span><span>10:30 − 12:00</span><span class="webHidden">11.12 − 11.19</span><span>12회</span><span>김하늘</span></dd>
+								</dl>
+							</div>
+							<div class="price">
+								<strong>87,000원</strong>
+							</div>
+							<div class="choice">
+								<button>담기</button>
+								<a href="#">신청</a>
 							</div>
 						</li>
 						<li class="end">
@@ -606,14 +630,17 @@
 								<dd>목요일</dd>
 							</dl>
 							<div class="lecture">
-								<strong>Signature</strong>
+								<strong>Online</strong>
 								<dl>
 									<dt>Cello & Guitar Strings Duo Concert: 3 Colors & More</dt>
-									<dd><span>abcde(******)</span><span>10:30 − 12:00</span><span class="webHidden">11.12 − 11.19</span><span>12회</span><span>김하늘</span></dd>
+									<dd><span class="id">abcde(******)</span><span>10:30 − 12:00</span><span class="webHidden">11.12 − 11.19</span><span>12회</span><span>김하늘</span></dd>
 								</dl>
 							</div>
-							<div class="online">
-								<button type="button" class="connect">콘텐츠 종료</button>
+							<div class="price">
+								<strong>87,000원</strong>
+							</div>
+							<div class="choice">
+								<a href="#">마감</a>
 							</div>
 						</li>
 					</ul>
@@ -688,8 +715,10 @@
 	<script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
 	<script src="../resources/js/common.js"></script>
 	<script>
-		var widthChk = document.querySelector('header');
-		if (widthChk.offsetWidth > 1599){
+		var widthChk = document.querySelector('.nav').offsetWidth;
+		var tabWidth = document.querySelector('.explore .thumbnail');
+		document.querySelector('.explore .tab').style.width = tabWidth.offsetWidth + 'px';
+		if (widthChk > 1279){
 			var fillterOpen = document.querySelector('.fillterOpen');
 			var fillterClose = document.querySelector('.fillterClose');
 			var searchWrap = document.querySelector('.searchWrap');
@@ -698,25 +727,41 @@
 				fillterOpen.classList.add('on');
 			});
 			fillterClose.addEventListener('click', function (e) {
+				console.log('a');
 				searchWrap.classList.add('on');
 				fillterOpen.classList.remove('on');
 			});
+			// Swiper
+			var swiper = new Swiper('.thumList', {
+				slidesPerView:'auto',
+				freeMode: true,
+			});
 
 			var tabFixed = document.querySelector('.explore');
-			var searchFixed = document.querySelector('.searchFixed');
+			var searchFixed = document.querySelector('.search');
+			var searchHeight = document.querySelector('.searchWrap .list');
 			window.addEventListener('scroll', function() {
 				var scrollTop = window.scrollY;
+				console.log(scrollTop + ' = ' + searchHeight.offsetHeight + 105);
 				if (scrollTop > 745) {
 					tabFixed.classList.add('on');
 				} else {
 					tabFixed.classList.remove('on');
 				}
 
-				if (scrollTop > 810 && !searchWrap.classList.contains('on')) {
+				if (scrollTop > 800 && !searchWrap.classList.contains('on')) {
 					searchFixed.classList.add('on');
+					if (searchHeight.offsetHeight > scrollTop + 105) {
+						searchFixed.style.top = (scrollTop - 800) + 'px';
+					}
 				} else {
 					searchFixed.classList.remove('on');
+					searchFixed.style.top = '0px';
 				}
+			});
+
+			window.addEventListener('resize', function() {
+				document.querySelector('.explore .tab').style.width = tabWidth.offsetWidth + 'px';
 			});
 		};
 	</script>
