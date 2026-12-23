@@ -551,7 +551,7 @@
 		</footer>
 	</div>
 
-	<div class="popup style01" style="width:400px; top:100px; left:600px;">
+	<div class="popup style01" style="width:400px; top:100px; left:600px; display:none;">
 		<div>
 			<div class="popContents">
 				<h5>콘텐츠 공유하기</h5>
@@ -588,9 +588,9 @@
 			},
 		});
 
-		var widthChk = document.querySelector('header');
+		var widthChk = document.querySelector('header .nav');
 		var tapContent = document.querySelectorAll('.detailOpen');
-		if (widthChk.offsetWidth > 1599){
+		if (widthChk.offsetWidth > 1279){
 			tapContent.forEach(function(e) {
 				e.setAttribute('open', 'open');
 			});

@@ -3,9 +3,15 @@
 	display:flex;
 	justify-content:space-between;
 	align-items:start;
-	width:1600px;
+	width:100%;
+	min-width:1280px;
+	max-width:1920px;
 	margin:56px auto 0;
-	padding-top:80px;
+	padding:80px 60px 0;
+	transition:.5s;
+	@media (min-width:1600px) {
+		padding:80px 120px 0;
+	}
 	&.img {
 		&:before {
 			content:'';
@@ -30,8 +36,8 @@
 		align-items:start;
 		gap:0 40px;
 		.img {
+			flex:1;
 			order:0;
-			width:1080px;
 			height:1080px;
 			margin-bottom:120px;
 			img {
@@ -42,10 +48,14 @@
 		}
 		.detailPrice {
 			order:2;
-			width:480px;
+			width:350px;
 			padding:40px 24px;
 			border:1px solid #EEE6D8;
 			background:#fff;
+			transition:.5s;
+			@media (min-width:1600px) {
+				width:480px;
+			}
 			> p {
 				display:flex;
 				justify-content:space-around;
@@ -239,11 +249,15 @@
 		.detailContent {
 			order:1;
 			display:flex;
-			justify-content:space-between;
 			align-items:start;
 			gap:0 40px;
+			width:100%;
 			> ol {
-				width:216px;
+				width:171px;
+				transition:.5s;
+				@media (min-width:1600px) {
+					width:216px;
+				}
 				li {
 					height:70px;
 					a {
@@ -261,13 +275,18 @@
 				}
 			}
 			> div {
-				width:824px;
+				width:559px;
+				transition:.5s;
+				@media (min-width:1600px) {
+					width:824px;
+				}
 				.info01 {
 					> div {
 						h4 {
 							font-size:48px;
 							line-height:70px;
 							font-weight:500;
+							letter-spacing:-0.2px;
 						}
 						> p {
 							margin-top:24px;
@@ -294,6 +313,8 @@
 								dl {
 									display:flex;
 									justify-content:flex-start;
+									align-items:center;
+									gap:0 40px;
 									margin-left:24px;
 									dt {
 										width:240px;
@@ -302,12 +323,16 @@
 										font-weight:500;
 									}
 									dd {
-										margin-left:40px;
+										flex:1;
 										padding-top:8px;
 										color:#666;
 										font-size:20px;
 										line-height:26px;
 										font-weight:400;
+										letter-spacing:-1px;
+										br {
+											display:none;
+										}
 									}
 								}
 							}
